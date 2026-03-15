@@ -1,0 +1,1275 @@
+source,source_id,name,healthkit_type,category,date,sentiment,has_cycling,popularity_metric
+app_store,APP1000,FitPro,HKQuantityTypeBodyMassIndex,Health & Fitness,2022-07-11,,True,72147
+app_store,APP1000,FitPro,HKQuantityTypeBasalEnergyBurned,Health & Fitness,2022-07-11,,True,72147
+app_store,APP1000,FitPro,HKWorkoutTypeSwimming,Health & Fitness,2022-07-11,,True,72147
+app_store,APP1000,FitPro,HKQuantityTypeDistanceWalkingRunning,Health & Fitness,2022-07-11,,True,72147
+app_store,APP1000,FitPro,HKQuantityTypeCyclingCadence,Health & Fitness,2022-07-11,,True,72147
+app_store,APP1001,HealthAI,HKWorkoutTypeCycling,Nutrition,2025-11-30,,True,147177
+app_store,APP1001,HealthAI,HKCategoryTypeSleepAnalysis,Nutrition,2025-11-30,,True,147177
+app_store,APP1001,HealthAI,HKQuantityTypeVO2Max,Nutrition,2025-11-30,,True,147177
+app_store,APP1001,HealthAI,HKQuantityTypeBloodGlucose,Nutrition,2025-11-30,,True,147177
+app_store,APP1001,HealthAI,HKQuantityTypeCyclingFTP,Nutrition,2025-11-30,,True,147177
+app_store,APP1002,Run360,HKQuantityTypeDistanceWalkingRunning,Sports,2022-06-11,,False,200195
+app_store,APP1002,Run360,HKQuantityTypeActiveEnergyBurned,Sports,2022-06-11,,False,200195
+app_store,APP1002,Run360,HKQuantityTypeBloodPressureDiastolic,Sports,2022-06-11,,False,200195
+app_store,APP1002,Run360,HKQuantityTypeDietaryEnergyConsumed,Sports,2022-06-11,,False,200195
+app_store,APP1002,Run360,HKQuantityTypeBloodPressureSystolic,Sports,2022-06-11,,False,200195
+app_store,APP1002,Run360,HKWorkoutTypeHIIT,Sports,2022-06-11,,False,200195
+app_store,APP1003,CycleDash,HKWorkoutTypeCycling,Nutrition,2024-02-18,,True,94850
+app_store,APP1003,CycleDash,HKQuantityTypeActiveEnergyBurned,Nutrition,2024-02-18,,True,94850
+app_store,APP1003,CycleDash,HKQuantityTypeHeartRate,Nutrition,2024-02-18,,True,94850
+app_store,APP1003,CycleDash,HKWorkoutTypeRunning,Nutrition,2024-02-18,,True,94850
+app_store,APP1003,CycleDash,HKQuantityTypeCyclingCadence,Nutrition,2024-02-18,,True,94850
+app_store,APP1004,WorkoutBuddy,HKWorkoutTypeRunning,Sports,2022-12-01,,True,93182
+app_store,APP1004,WorkoutBuddy,HKQuantityTypeBodyFatPercentage,Sports,2022-12-01,,True,93182
+app_store,APP1004,WorkoutBuddy,HKWorkoutTypeCycling,Sports,2022-12-01,,True,93182
+app_store,APP1004,WorkoutBuddy,HKQuantityTypeDietaryEnergyConsumed,Sports,2022-12-01,,True,93182
+app_store,APP1004,WorkoutBuddy,HKQuantityTypeCyclingPower,Sports,2022-12-01,,True,93182
+app_store,APP1005,TrackFit,HKWorkoutTypeRunning,Sports,2022-05-16,,True,167822
+app_store,APP1005,TrackFit,HKQuantityTypeOxygenSaturation,Sports,2022-05-16,,True,167822
+app_store,APP1005,TrackFit,HKQuantityTypeAppleExerciseTime,Sports,2022-05-16,,True,167822
+app_store,APP1005,TrackFit,HKWorkoutTypeYoga,Sports,2022-05-16,,True,167822
+app_store,APP1005,TrackFit,HKQuantityTypeCyclingCadence,Sports,2022-05-16,,True,167822
+app_store,APP1006,PulseWay,HKCategoryTypeSleepAnalysis,Nutrition,2025-01-08,,False,82540
+app_store,APP1006,PulseWay,HKQuantityTypeRestingHeartRate,Nutrition,2025-01-08,,False,82540
+app_store,APP1006,PulseWay,HKQuantityTypeBloodPressureDiastolic,Nutrition,2025-01-08,,False,82540
+app_store,APP1006,PulseWay,HKQuantityTypeDietaryWater,Nutrition,2025-01-08,,False,82540
+app_store,APP1007,VitaPlus,HKQuantityTypeBloodPressureSystolic,Nutrition,2022-05-11,,False,153019
+app_store,APP1007,VitaPlus,HKQuantityTypeBodyMassIndex,Nutrition,2022-05-11,,False,153019
+app_store,APP1007,VitaPlus,HKQuantityTypeBasalEnergyBurned,Nutrition,2022-05-11,,False,153019
+app_store,APP1007,VitaPlus,HKQuantityTypeWalkingHeartRateAverage,Nutrition,2022-05-11,,False,153019
+app_store,APP1007,VitaPlus,HKQuantityTypeRestingHeartRate,Nutrition,2022-05-11,,False,153019
+app_store,APP1007,VitaPlus,HKQuantityTypeActiveEnergyBurned,Nutrition,2022-05-11,,False,153019
+app_store,APP1007,VitaPlus,HKQuantityTypeHeartRate,Nutrition,2022-05-11,,False,153019
+app_store,APP1008,ActiveZone,HKQuantityTypeVO2Max,Nutrition,2022-08-17,,False,138754
+app_store,APP1008,ActiveZone,HKQuantityTypeAppleStandTime,Nutrition,2022-08-17,,False,138754
+app_store,APP1008,ActiveZone,HKQuantityTypeStepCount,Nutrition,2022-08-17,,False,138754
+app_store,APP1008,ActiveZone,HKWorkoutTypeRunning,Nutrition,2022-08-17,,False,138754
+app_store,APP1008,ActiveZone,HKWorkoutTypeSwimming,Nutrition,2022-08-17,,False,138754
+app_store,APP1009,ZenMax,HKQuantityTypeWalkingHeartRateAverage,Medical,2024-02-05,,False,189342
+app_store,APP1009,ZenMax,HKWorkoutTypeYoga,Medical,2024-02-05,,False,189342
+app_store,APP1009,ZenMax,HKQuantityTypeFlightsClimbed,Medical,2024-02-05,,False,189342
+app_store,APP1009,ZenMax,HKQuantityTypeDietaryEnergyConsumed,Medical,2024-02-05,,False,189342
+app_store,APP1009,ZenMax,HKQuantityTypeDistanceWalkingRunning,Medical,2024-02-05,,False,189342
+app_store,APP1010,StrongCore,HKQuantityTypeDistanceSwimming,Nutrition,2023-05-06,,True,241860
+app_store,APP1010,StrongCore,HKQuantityTypeCyclingPower,Nutrition,2023-05-06,,True,241860
+app_store,APP1011,CardioLog,HKQuantityTypeAppleExerciseTime,Nutrition,2023-03-10,,False,22503
+app_store,APP1011,CardioLog,HKQuantityTypeActiveEnergyBurned,Nutrition,2023-03-10,,False,22503
+app_store,APP1011,CardioLog,HKWorkoutTypeYoga,Nutrition,2023-03-10,,False,22503
+app_store,APP1011,CardioLog,HKQuantityTypeVO2Max,Nutrition,2023-03-10,,False,22503
+app_store,APP1011,CardioLog,HKQuantityTypeAppleStandTime,Nutrition,2023-03-10,,False,22503
+app_store,APP1011,CardioLog,HKQuantityTypeBasalEnergyBurned,Nutrition,2023-03-10,,False,22503
+app_store,APP1011,CardioLog,HKWorkoutTypeHIIT,Nutrition,2023-03-10,,False,22503
+app_store,APP1011,CardioLog,HKWorkoutTypeRunning,Nutrition,2023-03-10,,False,22503
+app_store,APP1012,StepGo,HKQuantityTypeRespiratoryRate,Medical,2022-01-15,,False,104643
+app_store,APP1012,StepGo,HKQuantityTypeDietaryWater,Medical,2022-01-15,,False,104643
+app_store,APP1012,StepGo,HKQuantityTypeWalkingHeartRateAverage,Medical,2022-01-15,,False,104643
+app_store,APP1012,StepGo,HKQuantityTypeDietaryEnergyConsumed,Medical,2022-01-15,,False,104643
+app_store,APP1012,StepGo,HKQuantityTypeDistanceWalkingRunning,Medical,2022-01-15,,False,104643
+app_store,APP1012,StepGo,HKQuantityTypeBodyMassIndex,Medical,2022-01-15,,False,104643
+app_store,APP1013,MoveApp,HKQuantityTypeAppleStandTime,Health & Fitness,2022-09-28,,False,237400
+app_store,APP1014,EndureTracker,HKWorkoutTypeHIIT,Nutrition,2022-05-05,,False,63750
+app_store,APP1014,EndureTracker,HKQuantityTypeBloodGlucose,Nutrition,2022-05-05,,False,63750
+app_store,APP1014,EndureTracker,HKQuantityTypeBodyMass,Nutrition,2022-05-05,,False,63750
+app_store,APP1014,EndureTracker,HKQuantityTypeDistanceWalkingRunning,Nutrition,2022-05-05,,False,63750
+app_store,APP1014,EndureTracker,HKQuantityTypeAppleExerciseTime,Nutrition,2022-05-05,,False,63750
+app_store,APP1014,EndureTracker,HKWorkoutTypeRunning,Nutrition,2022-05-05,,False,63750
+app_store,APP1014,EndureTracker,HKQuantityTypeDietaryWater,Nutrition,2022-05-05,,False,63750
+app_store,APP1014,EndureTracker,HKQuantityTypeBloodPressureSystolic,Nutrition,2022-05-05,,False,63750
+app_store,APP1015,CoreLab,HKQuantityTypeBodyMass,Sports,2025-02-01,,False,28694
+app_store,APP1015,CoreLab,HKQuantityTypeVO2Max,Sports,2025-02-01,,False,28694
+app_store,APP1015,CoreLab,HKQuantityTypeRespiratoryRate,Sports,2025-02-01,,False,28694
+app_store,APP1015,CoreLab,HKQuantityTypeBasalEnergyBurned,Sports,2025-02-01,,False,28694
+app_store,APP1016,PeakMate,HKQuantityTypeFlightsClimbed,Nutrition,2023-06-28,,True,24498
+app_store,APP1016,PeakMate,HKQuantityTypeBloodGlucose,Nutrition,2023-06-28,,True,24498
+app_store,APP1016,PeakMate,HKQuantityTypeRestingHeartRate,Nutrition,2023-06-28,,True,24498
+app_store,APP1016,PeakMate,HKQuantityTypeBodyMass,Nutrition,2023-06-28,,True,24498
+app_store,APP1016,PeakMate,HKQuantityTypeCyclingFTP,Nutrition,2023-06-28,,True,24498
+app_store,APP1017,StrideLife,HKQuantityTypeBasalEnergyBurned,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeBodyMass,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeHeight,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeDietaryWater,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeHeartRate,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeDistanceCycling,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKWorkoutTypeSwimming,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeVO2Max,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeCyclingSpeed,Lifestyle,2022-11-19,,True,182657
+app_store,APP1017,StrideLife,HKQuantityTypeCyclingCadence,Lifestyle,2022-11-19,,True,182657
+app_store,APP1018,FlexHub,HKQuantityTypeDistanceSwimming,Nutrition,2025-03-31,,False,48762
+app_store,APP1018,FlexHub,HKQuantityTypeActiveEnergyBurned,Nutrition,2025-03-31,,False,48762
+app_store,APP1019,LiftNow,HKQuantityTypeDietaryEnergyConsumed,Nutrition,2022-05-29,,True,172376
+app_store,APP1019,LiftNow,HKQuantityTypeBodyFatPercentage,Nutrition,2022-05-29,,True,172376
+app_store,APP1019,LiftNow,HKQuantityTypeBodyMass,Nutrition,2022-05-29,,True,172376
+app_store,APP1019,LiftNow,HKWorkoutTypeRunning,Nutrition,2022-05-29,,True,172376
+app_store,APP1019,LiftNow,HKWorkoutTypeCycling,Nutrition,2022-05-29,,True,172376
+app_store,APP1019,LiftNow,HKQuantityTypeOxygenSaturation,Nutrition,2022-05-29,,True,172376
+app_store,APP1020,BurnLink,HKQuantityTypeVO2Max,Nutrition,2024-01-27,,True,26259
+app_store,APP1020,BurnLink,HKQuantityTypeBodyMass,Nutrition,2024-01-27,,True,26259
+app_store,APP1020,BurnLink,HKQuantityTypeCyclingFTP,Nutrition,2024-01-27,,True,26259
+app_store,APP1021,PaceCoach,HKQuantityTypeDistanceSwimming,Lifestyle,2023-06-26,,False,184478
+app_store,APP1021,PaceCoach,HKWorkoutTypeHIIT,Lifestyle,2023-06-26,,False,184478
+app_store,APP1021,PaceCoach,HKCategoryTypeSleepAnalysis,Lifestyle,2023-06-26,,False,184478
+app_store,APP1021,PaceCoach,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2023-06-26,,False,184478
+app_store,APP1021,PaceCoach,HKQuantityTypeStepCount,Lifestyle,2023-06-26,,False,184478
+app_store,APP1022,SwiftSync,HKQuantityTypeHeight,Health & Fitness,2022-07-09,,True,40799
+app_store,APP1022,SwiftSync,HKQuantityTypeDistanceSwimming,Health & Fitness,2022-07-09,,True,40799
+app_store,APP1022,SwiftSync,HKQuantityTypeBodyMass,Health & Fitness,2022-07-09,,True,40799
+app_store,APP1022,SwiftSync,HKWorkoutTypeCycling,Health & Fitness,2022-07-09,,True,40799
+app_store,APP1022,SwiftSync,HKQuantityTypeOxygenSaturation,Health & Fitness,2022-07-09,,True,40799
+app_store,APP1023,IronFlow,HKCategoryTypeSleepAnalysis,Sports,2025-11-16,,True,87489
+app_store,APP1023,IronFlow,HKQuantityTypeBodyFatPercentage,Sports,2025-11-16,,True,87489
+app_store,APP1023,IronFlow,HKQuantityTypeFlightsClimbed,Sports,2025-11-16,,True,87489
+app_store,APP1023,IronFlow,HKQuantityTypeCyclingFTP,Sports,2025-11-16,,True,87489
+app_store,APP1024,FitPro2,HKQuantityTypeBasalEnergyBurned,Sports,2025-06-25,,False,38871
+app_store,APP1024,FitPro2,HKQuantityTypeHeartRate,Sports,2025-06-25,,False,38871
+app_store,APP1024,FitPro2,HKQuantityTypeHeight,Sports,2025-06-25,,False,38871
+app_store,APP1024,FitPro2,HKQuantityTypeBloodPressureSystolic,Sports,2025-06-25,,False,38871
+app_store,APP1024,FitPro2,HKWorkoutTypeHIIT,Sports,2025-06-25,,False,38871
+app_store,APP1024,FitPro2,HKQuantityTypeDietaryWater,Sports,2025-06-25,,False,38871
+app_store,APP1024,FitPro2,HKQuantityTypeAppleExerciseTime,Sports,2025-06-25,,False,38871
+app_store,APP1025,HealthAI5,HKQuantityTypeDietaryWater,Medical,2023-07-01,,False,212588
+app_store,APP1025,HealthAI5,HKQuantityTypeBloodGlucose,Medical,2023-07-01,,False,212588
+app_store,APP1025,HealthAI5,HKQuantityTypeStepCount,Medical,2023-07-01,,False,212588
+app_store,APP1026,Run3603,HKQuantityTypeBodyMassIndex,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKQuantityTypeBodyMass,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKQuantityTypeAppleExerciseTime,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKQuantityTypeRespiratoryRate,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKQuantityTypeBloodPressureSystolic,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKQuantityTypeHeight,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKQuantityTypeDietaryEnergyConsumed,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKWorkoutTypeSwimming,Lifestyle,2023-12-21,,True,225125
+app_store,APP1026,Run3603,HKQuantityTypeCyclingSpeed,Lifestyle,2023-12-21,,True,225125
+app_store,APP1027,CycleDash8,HKQuantityTypeDietaryWater,Nutrition,2023-12-09,,True,7285
+app_store,APP1027,CycleDash8,HKQuantityTypeBodyFatPercentage,Nutrition,2023-12-09,,True,7285
+app_store,APP1027,CycleDash8,HKQuantityTypeCyclingSpeed,Nutrition,2023-12-09,,True,7285
+app_store,APP1027,CycleDash8,HKQuantityTypeCyclingFTP,Nutrition,2023-12-09,,True,7285
+app_store,APP1028,WorkoutBuddy7,HKQuantityTypeBloodPressureDiastolic,Lifestyle,2025-11-07,,True,134116
+app_store,APP1028,WorkoutBuddy7,HKQuantityTypeDietaryWater,Lifestyle,2025-11-07,,True,134116
+app_store,APP1028,WorkoutBuddy7,HKQuantityTypeCyclingFTP,Lifestyle,2025-11-07,,True,134116
+app_store,APP1029,TrackFit5,HKQuantityTypeDistanceSwimming,Sports,2022-09-18,,False,248791
+app_store,APP1029,TrackFit5,HKQuantityTypeOxygenSaturation,Sports,2022-09-18,,False,248791
+app_store,APP1029,TrackFit5,HKWorkoutTypeRunning,Sports,2022-09-18,,False,248791
+app_store,APP1029,TrackFit5,HKQuantityTypeDistanceWalkingRunning,Sports,2022-09-18,,False,248791
+app_store,APP1029,TrackFit5,HKWorkoutTypeSwimming,Sports,2022-09-18,,False,248791
+app_store,APP1029,TrackFit5,HKQuantityTypeHeight,Sports,2022-09-18,,False,248791
+app_store,APP1030,PulseWay8,HKQuantityTypeVO2Max,Medical,2024-11-12,,False,78942
+app_store,APP1030,PulseWay8,HKQuantityTypeAppleExerciseTime,Medical,2024-11-12,,False,78942
+app_store,APP1030,PulseWay8,HKQuantityTypeStepCount,Medical,2024-11-12,,False,78942
+app_store,APP1030,PulseWay8,HKQuantityTypeHeight,Medical,2024-11-12,,False,78942
+app_store,APP1030,PulseWay8,HKQuantityTypeDietaryWater,Medical,2024-11-12,,False,78942
+app_store,APP1030,PulseWay8,HKQuantityTypeBodyMass,Medical,2024-11-12,,False,78942
+app_store,APP1030,PulseWay8,HKQuantityTypeBloodGlucose,Medical,2024-11-12,,False,78942
+app_store,APP1031,VitaPlus4,HKQuantityTypeActiveEnergyBurned,Health & Fitness,2025-06-05,,True,174075
+app_store,APP1031,VitaPlus4,HKQuantityTypeAppleExerciseTime,Health & Fitness,2025-06-05,,True,174075
+app_store,APP1031,VitaPlus4,HKWorkoutTypeYoga,Health & Fitness,2025-06-05,,True,174075
+app_store,APP1031,VitaPlus4,HKQuantityTypeBodyMassIndex,Health & Fitness,2025-06-05,,True,174075
+app_store,APP1031,VitaPlus4,HKWorkoutTypeRunning,Health & Fitness,2025-06-05,,True,174075
+app_store,APP1031,VitaPlus4,HKQuantityTypeHeight,Health & Fitness,2025-06-05,,True,174075
+app_store,APP1031,VitaPlus4,HKQuantityTypeCyclingCadence,Health & Fitness,2025-06-05,,True,174075
+app_store,APP1032,ActiveZone3,HKWorkoutTypeCycling,Lifestyle,2024-05-20,,True,165139
+app_store,APP1032,ActiveZone3,HKQuantityTypeBloodPressureDiastolic,Lifestyle,2024-05-20,,True,165139
+app_store,APP1032,ActiveZone3,HKQuantityTypeRestingHeartRate,Lifestyle,2024-05-20,,True,165139
+app_store,APP1032,ActiveZone3,HKQuantityTypeBodyMassIndex,Lifestyle,2024-05-20,,True,165139
+app_store,APP1033,ZenMax9,HKQuantityTypeRespiratoryRate,Health & Fitness,2025-06-08,,False,240559
+app_store,APP1033,ZenMax9,HKQuantityTypeBasalEnergyBurned,Health & Fitness,2025-06-08,,False,240559
+app_store,APP1034,StrongCore8,HKQuantityTypeRespiratoryRate,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKQuantityTypeBodyFatPercentage,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKWorkoutTypeYoga,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKQuantityTypeBodyMassIndex,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKCategoryTypeSleepAnalysis,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKQuantityTypeDietaryWater,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKQuantityTypeWalkingHeartRateAverage,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKQuantityTypeRestingHeartRate,Nutrition,2023-11-19,,True,41772
+app_store,APP1034,StrongCore8,HKQuantityTypeCyclingCadence,Nutrition,2023-11-19,,True,41772
+app_store,APP1035,CardioLog3,HKWorkoutTypeCycling,Medical,2024-03-08,,True,100460
+app_store,APP1035,CardioLog3,HKQuantityTypeBodyMass,Medical,2024-03-08,,True,100460
+app_store,APP1035,CardioLog3,HKQuantityTypeActiveEnergyBurned,Medical,2024-03-08,,True,100460
+app_store,APP1035,CardioLog3,HKQuantityTypeCyclingFTP,Medical,2024-03-08,,True,100460
+app_store,APP1036,StepGo2,HKQuantityTypeHeight,Nutrition,2023-07-13,,False,1595
+app_store,APP1036,StepGo2,HKWorkoutTypeYoga,Nutrition,2023-07-13,,False,1595
+app_store,APP1036,StepGo2,HKQuantityTypeBloodPressureDiastolic,Nutrition,2023-07-13,,False,1595
+app_store,APP1036,StepGo2,HKQuantityTypeAppleExerciseTime,Nutrition,2023-07-13,,False,1595
+app_store,APP1036,StepGo2,HKQuantityTypeBloodGlucose,Nutrition,2023-07-13,,False,1595
+app_store,APP1036,StepGo2,HKQuantityTypeVO2Max,Nutrition,2023-07-13,,False,1595
+app_store,APP1037,MoveApp2,HKWorkoutTypeSwimming,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeFlightsClimbed,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeAppleExerciseTime,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeRespiratoryRate,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeBasalEnergyBurned,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeDistanceSwimming,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeVO2Max,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeCyclingSpeed,Lifestyle,2022-10-05,,True,178082
+app_store,APP1037,MoveApp2,HKQuantityTypeCyclingFTP,Lifestyle,2022-10-05,,True,178082
+app_store,APP1038,EndureTracker4,HKQuantityTypeRespiratoryRate,Health & Fitness,2024-08-21,,False,85863
+app_store,APP1038,EndureTracker4,HKQuantityTypeOxygenSaturation,Health & Fitness,2024-08-21,,False,85863
+app_store,APP1038,EndureTracker4,HKWorkoutTypeYoga,Health & Fitness,2024-08-21,,False,85863
+app_store,APP1038,EndureTracker4,HKQuantityTypeDietaryWater,Health & Fitness,2024-08-21,,False,85863
+app_store,APP1039,CoreLab2,HKWorkoutTypeYoga,Sports,2022-09-16,,True,18037
+app_store,APP1039,CoreLab2,HKQuantityTypeCyclingSpeed,Sports,2022-09-16,,True,18037
+app_store,APP1040,PeakMate3,HKWorkoutTypeYoga,Nutrition,2022-02-22,,False,121955
+app_store,APP1040,PeakMate3,HKQuantityTypeBloodPressureSystolic,Nutrition,2022-02-22,,False,121955
+app_store,APP1040,PeakMate3,HKQuantityTypeFlightsClimbed,Nutrition,2022-02-22,,False,121955
+app_store,APP1040,PeakMate3,HKQuantityTypeDistanceSwimming,Nutrition,2022-02-22,,False,121955
+app_store,APP1040,PeakMate3,HKWorkoutTypeSwimming,Nutrition,2022-02-22,,False,121955
+app_store,APP1041,StrideLife8,HKQuantityTypeDistanceCycling,Lifestyle,2022-09-05,,True,52040
+app_store,APP1041,StrideLife8,HKWorkoutTypeCycling,Lifestyle,2022-09-05,,True,52040
+app_store,APP1042,FlexHub2,HKQuantityTypeActiveEnergyBurned,Sports,2022-11-10,,False,173463
+app_store,APP1042,FlexHub2,HKQuantityTypeWalkingHeartRateAverage,Sports,2022-11-10,,False,173463
+app_store,APP1042,FlexHub2,HKCategoryTypeSleepAnalysis,Sports,2022-11-10,,False,173463
+app_store,APP1042,FlexHub2,HKQuantityTypeOxygenSaturation,Sports,2022-11-10,,False,173463
+app_store,APP1042,FlexHub2,HKQuantityTypeStepCount,Sports,2022-11-10,,False,173463
+app_store,APP1042,FlexHub2,HKQuantityTypeBloodGlucose,Sports,2022-11-10,,False,173463
+app_store,APP1043,LiftNow6,HKQuantityTypeRespiratoryRate,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKQuantityTypeBloodGlucose,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKQuantityTypeAppleExerciseTime,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKWorkoutTypeSwimming,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKQuantityTypeDistanceCycling,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKQuantityTypeBodyFatPercentage,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKQuantityTypeOxygenSaturation,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKQuantityTypeBodyMassIndex,Nutrition,2025-03-13,,True,141128
+app_store,APP1043,LiftNow6,HKQuantityTypeCyclingPower,Nutrition,2025-03-13,,True,141128
+app_store,APP1044,BurnLink8,HKQuantityTypeFlightsClimbed,Sports,2024-11-24,,False,223122
+app_store,APP1044,BurnLink8,HKQuantityTypeRestingHeartRate,Sports,2024-11-24,,False,223122
+app_store,APP1044,BurnLink8,HKQuantityTypeBodyMass,Sports,2024-11-24,,False,223122
+app_store,APP1044,BurnLink8,HKQuantityTypeBloodPressureSystolic,Sports,2024-11-24,,False,223122
+app_store,APP1044,BurnLink8,HKWorkoutTypeHIIT,Sports,2024-11-24,,False,223122
+app_store,APP1044,BurnLink8,HKQuantityTypeBodyFatPercentage,Sports,2024-11-24,,False,223122
+app_store,APP1045,PaceCoach3,HKWorkoutTypeCycling,Medical,2025-09-21,,True,128127
+app_store,APP1045,PaceCoach3,HKQuantityTypeRestingHeartRate,Medical,2025-09-21,,True,128127
+app_store,APP1045,PaceCoach3,HKCategoryTypeSleepAnalysis,Medical,2025-09-21,,True,128127
+app_store,APP1045,PaceCoach3,HKQuantityTypeRespiratoryRate,Medical,2025-09-21,,True,128127
+app_store,APP1045,PaceCoach3,HKQuantityTypeCyclingPower,Medical,2025-09-21,,True,128127
+app_store,APP1046,SwiftSync9,HKQuantityTypeBloodPressureSystolic,Nutrition,2023-01-28,,True,111593
+app_store,APP1046,SwiftSync9,HKWorkoutTypeCycling,Nutrition,2023-01-28,,True,111593
+app_store,APP1046,SwiftSync9,HKQuantityTypeRespiratoryRate,Nutrition,2023-01-28,,True,111593
+app_store,APP1046,SwiftSync9,HKQuantityTypeBodyFatPercentage,Nutrition,2023-01-28,,True,111593
+app_store,APP1046,SwiftSync9,HKQuantityTypeHeight,Nutrition,2023-01-28,,True,111593
+app_store,APP1046,SwiftSync9,HKQuantityTypeAppleExerciseTime,Nutrition,2023-01-28,,True,111593
+app_store,APP1047,IronFlow9,HKQuantityTypeDistanceWalkingRunning,Sports,2022-04-22,,False,199333
+app_store,APP1047,IronFlow9,HKQuantityTypeAppleExerciseTime,Sports,2022-04-22,,False,199333
+app_store,APP1047,IronFlow9,HKQuantityTypeBodyMass,Sports,2022-04-22,,False,199333
+app_store,APP1047,IronFlow9,HKQuantityTypeHeight,Sports,2022-04-22,,False,199333
+app_store,APP1047,IronFlow9,HKQuantityTypeBodyMassIndex,Sports,2022-04-22,,False,199333
+app_store,APP1048,FitPro4,HKQuantityTypeRestingHeartRate,Lifestyle,2022-06-01,,True,3265
+app_store,APP1048,FitPro4,HKQuantityTypeRespiratoryRate,Lifestyle,2022-06-01,,True,3265
+app_store,APP1048,FitPro4,HKQuantityTypeOxygenSaturation,Lifestyle,2022-06-01,,True,3265
+app_store,APP1048,FitPro4,HKQuantityTypeFlightsClimbed,Lifestyle,2022-06-01,,True,3265
+app_store,APP1048,FitPro4,HKQuantityTypeHeartRate,Lifestyle,2022-06-01,,True,3265
+app_store,APP1048,FitPro4,HKQuantityTypeCyclingFTP,Lifestyle,2022-06-01,,True,3265
+app_store,APP1049,HealthAI2,HKQuantityTypeActiveEnergyBurned,Medical,2024-07-11,,False,147595
+app_store,APP1049,HealthAI2,HKQuantityTypeBodyMassIndex,Medical,2024-07-11,,False,147595
+app_store,APP1049,HealthAI2,HKQuantityTypeDistanceWalkingRunning,Medical,2024-07-11,,False,147595
+app_store,APP1049,HealthAI2,HKQuantityTypeVO2Max,Medical,2024-07-11,,False,147595
+app_store,APP1049,HealthAI2,HKWorkoutTypeYoga,Medical,2024-07-11,,False,147595
+app_store,APP1050,Run3606,HKQuantityTypeDistanceSwimming,Nutrition,2025-09-14,,True,80103
+app_store,APP1050,Run3606,HKQuantityTypeCyclingPower,Nutrition,2025-09-14,,True,80103
+app_store,APP1051,CycleDash5,HKQuantityTypeBloodGlucose,Medical,2025-12-10,,True,41084
+app_store,APP1052,WorkoutBuddy3,HKQuantityTypeBloodGlucose,Medical,2023-09-22,,True,206574
+app_store,APP1052,WorkoutBuddy3,HKQuantityTypeDistanceWalkingRunning,Medical,2023-09-22,,True,206574
+app_store,APP1052,WorkoutBuddy3,HKQuantityTypeVO2Max,Medical,2023-09-22,,True,206574
+app_store,APP1052,WorkoutBuddy3,HKQuantityTypeBodyMassIndex,Medical,2023-09-22,,True,206574
+app_store,APP1052,WorkoutBuddy3,HKQuantityTypeCyclingFTP,Medical,2023-09-22,,True,206574
+app_store,APP1053,TrackFit6,HKWorkoutTypeCycling,Lifestyle,2025-05-21,,True,180582
+app_store,APP1053,TrackFit6,HKQuantityTypeBloodPressureDiastolic,Lifestyle,2025-05-21,,True,180582
+app_store,APP1053,TrackFit6,HKQuantityTypeBodyFatPercentage,Lifestyle,2025-05-21,,True,180582
+app_store,APP1053,TrackFit6,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2025-05-21,,True,180582
+app_store,APP1053,TrackFit6,HKQuantityTypeVO2Max,Lifestyle,2025-05-21,,True,180582
+app_store,APP1053,TrackFit6,HKQuantityTypeCyclingPower,Lifestyle,2025-05-21,,True,180582
+app_store,APP1053,TrackFit6,HKQuantityTypeCyclingCadence,Lifestyle,2025-05-21,,True,180582
+app_store,APP1054,PulseWay3,HKWorkoutTypeYoga,Medical,2024-11-28,,True,219191
+app_store,APP1054,PulseWay3,HKQuantityTypeCyclingCadence,Medical,2024-11-28,,True,219191
+app_store,APP1055,VitaPlus6,HKQuantityTypeActiveEnergyBurned,Medical,2025-01-31,,False,114314
+app_store,APP1055,VitaPlus6,HKQuantityTypeRestingHeartRate,Medical,2025-01-31,,False,114314
+app_store,APP1055,VitaPlus6,HKQuantityTypeBloodPressureSystolic,Medical,2025-01-31,,False,114314
+app_store,APP1055,VitaPlus6,HKQuantityTypeBloodGlucose,Medical,2025-01-31,,False,114314
+app_store,APP1055,VitaPlus6,HKQuantityTypeOxygenSaturation,Medical,2025-01-31,,False,114314
+app_store,APP1055,VitaPlus6,HKWorkoutTypeHIIT,Medical,2025-01-31,,False,114314
+app_store,APP1055,VitaPlus6,HKWorkoutTypeRunning,Medical,2025-01-31,,False,114314
+app_store,APP1055,VitaPlus6,HKQuantityTypeDistanceWalkingRunning,Medical,2025-01-31,,False,114314
+app_store,APP1056,ActiveZone37,HKQuantityTypeAppleStandTime,Sports,2022-04-16,,False,202568
+app_store,APP1056,ActiveZone37,HKQuantityTypeWalkingHeartRateAverage,Sports,2022-04-16,,False,202568
+app_store,APP1056,ActiveZone37,HKQuantityTypeAppleExerciseTime,Sports,2022-04-16,,False,202568
+app_store,APP1056,ActiveZone37,HKQuantityTypeStepCount,Sports,2022-04-16,,False,202568
+app_store,APP1056,ActiveZone37,HKWorkoutTypeRunning,Sports,2022-04-16,,False,202568
+app_store,APP1056,ActiveZone37,HKQuantityTypeVO2Max,Sports,2022-04-16,,False,202568
+app_store,APP1056,ActiveZone37,HKQuantityTypeRespiratoryRate,Sports,2022-04-16,,False,202568
+app_store,APP1057,ZenMax4,HKQuantityTypeDistanceWalkingRunning,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKQuantityTypeStepCount,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKCategoryTypeSleepAnalysis,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKQuantityTypeDistanceSwimming,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKWorkoutTypeHIIT,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKQuantityTypeBodyMassIndex,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKWorkoutTypeCycling,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKQuantityTypeFlightsClimbed,Sports,2024-08-03,,True,183092
+app_store,APP1057,ZenMax4,HKQuantityTypeCyclingPower,Sports,2024-08-03,,True,183092
+app_store,APP1058,StrongCore4,HKQuantityTypeBloodGlucose,Lifestyle,2022-05-23,,False,76559
+app_store,APP1058,StrongCore4,HKQuantityTypeAppleExerciseTime,Lifestyle,2022-05-23,,False,76559
+app_store,APP1058,StrongCore4,HKQuantityTypeRestingHeartRate,Lifestyle,2022-05-23,,False,76559
+app_store,APP1058,StrongCore4,HKQuantityTypeBodyMassIndex,Lifestyle,2022-05-23,,False,76559
+app_store,APP1058,StrongCore4,HKQuantityTypeRespiratoryRate,Lifestyle,2022-05-23,,False,76559
+app_store,APP1059,CardioLog8,HKQuantityTypeAppleExerciseTime,Sports,2023-12-08,,True,133150
+app_store,APP1059,CardioLog8,HKQuantityTypeStepCount,Sports,2023-12-08,,True,133150
+app_store,APP1059,CardioLog8,HKQuantityTypeHeight,Sports,2023-12-08,,True,133150
+app_store,APP1059,CardioLog8,HKWorkoutTypeSwimming,Sports,2023-12-08,,True,133150
+app_store,APP1059,CardioLog8,HKQuantityTypeDistanceCycling,Sports,2023-12-08,,True,133150
+app_store,APP1060,StepGo8,HKWorkoutTypeCycling,Lifestyle,2024-03-01,,True,228010
+app_store,APP1060,StepGo8,HKQuantityTypeBodyMassIndex,Lifestyle,2024-03-01,,True,228010
+app_store,APP1060,StepGo8,HKQuantityTypeDistanceCycling,Lifestyle,2024-03-01,,True,228010
+app_store,APP1060,StepGo8,HKQuantityTypeBloodPressureDiastolic,Lifestyle,2024-03-01,,True,228010
+app_store,APP1060,StepGo8,HKQuantityTypeCyclingCadence,Lifestyle,2024-03-01,,True,228010
+app_store,APP1061,MoveApp4,HKQuantityTypeAppleStandTime,Lifestyle,2022-06-03,,True,33144
+app_store,APP1061,MoveApp4,HKQuantityTypeDistanceWalkingRunning,Lifestyle,2022-06-03,,True,33144
+app_store,APP1061,MoveApp4,HKQuantityTypeDietaryEnergyConsumed,Lifestyle,2022-06-03,,True,33144
+app_store,APP1061,MoveApp4,HKQuantityTypeRespiratoryRate,Lifestyle,2022-06-03,,True,33144
+app_store,APP1061,MoveApp4,HKQuantityTypeDietaryWater,Lifestyle,2022-06-03,,True,33144
+app_store,APP1061,MoveApp4,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2022-06-03,,True,33144
+app_store,APP1061,MoveApp4,HKQuantityTypeCyclingPower,Lifestyle,2022-06-03,,True,33144
+app_store,APP1062,EndureTracker6,HKQuantityTypeAppleStandTime,Sports,2025-01-13,,False,104247
+app_store,APP1062,EndureTracker6,HKQuantityTypeOxygenSaturation,Sports,2025-01-13,,False,104247
+app_store,APP1063,CoreLab3,HKQuantityTypeBodyMassIndex,Medical,2022-03-01,,False,241466
+app_store,APP1063,CoreLab3,HKWorkoutTypeSwimming,Medical,2022-03-01,,False,241466
+app_store,APP1063,CoreLab3,HKQuantityTypeActiveEnergyBurned,Medical,2022-03-01,,False,241466
+app_store,APP1063,CoreLab3,HKQuantityTypeBloodGlucose,Medical,2022-03-01,,False,241466
+app_store,APP1063,CoreLab3,HKQuantityTypeDistanceWalkingRunning,Medical,2022-03-01,,False,241466
+app_store,APP1064,PeakMate2,HKQuantityTypeBodyMassIndex,Sports,2025-06-23,,True,112951
+app_store,APP1064,PeakMate2,HKQuantityTypeWalkingHeartRateAverage,Sports,2025-06-23,,True,112951
+app_store,APP1064,PeakMate2,HKQuantityTypeBloodGlucose,Sports,2025-06-23,,True,112951
+app_store,APP1064,PeakMate2,HKQuantityTypeCyclingFTP,Sports,2025-06-23,,True,112951
+app_store,APP1065,StrideLife9,HKQuantityTypeRespiratoryRate,Nutrition,2023-12-09,,False,120937
+app_store,APP1065,StrideLife9,HKQuantityTypeBodyFatPercentage,Nutrition,2023-12-09,,False,120937
+app_store,APP1065,StrideLife9,HKWorkoutTypeRunning,Nutrition,2023-12-09,,False,120937
+app_store,APP1065,StrideLife9,HKQuantityTypeStepCount,Nutrition,2023-12-09,,False,120937
+app_store,APP1065,StrideLife9,HKQuantityTypeDietaryWater,Nutrition,2023-12-09,,False,120937
+app_store,APP1066,FlexHub6,HKQuantityTypeBodyMass,Lifestyle,2022-02-14,,False,119806
+app_store,APP1066,FlexHub6,HKQuantityTypeBloodPressureDiastolic,Lifestyle,2022-02-14,,False,119806
+app_store,APP1066,FlexHub6,HKQuantityTypeAppleStandTime,Lifestyle,2022-02-14,,False,119806
+app_store,APP1066,FlexHub6,HKQuantityTypeRestingHeartRate,Lifestyle,2022-02-14,,False,119806
+app_store,APP1066,FlexHub6,HKQuantityTypeDistanceWalkingRunning,Lifestyle,2022-02-14,,False,119806
+app_store,APP1067,LiftNow8,HKQuantityTypeDietaryEnergyConsumed,Sports,2025-05-28,,False,226822
+app_store,APP1068,BurnLink5,HKCategoryTypeSleepAnalysis,Medical,2022-09-27,,True,177721
+app_store,APP1068,BurnLink5,HKQuantityTypeDistanceWalkingRunning,Medical,2022-09-27,,True,177721
+app_store,APP1068,BurnLink5,HKQuantityTypeDietaryWater,Medical,2022-09-27,,True,177721
+app_store,APP1068,BurnLink5,HKQuantityTypeCyclingPower,Medical,2022-09-27,,True,177721
+app_store,APP1068,BurnLink5,HKQuantityTypeCyclingFTP,Medical,2022-09-27,,True,177721
+app_store,APP1069,PaceCoach6,HKQuantityTypeBasalEnergyBurned,Sports,2024-09-13,,False,46092
+app_store,APP1069,PaceCoach6,HKWorkoutTypeHIIT,Sports,2024-09-13,,False,46092
+app_store,APP1069,PaceCoach6,HKQuantityTypeVO2Max,Sports,2024-09-13,,False,46092
+app_store,APP1069,PaceCoach6,HKQuantityTypeDietaryWater,Sports,2024-09-13,,False,46092
+app_store,APP1070,SwiftSync6,HKQuantityTypeBasalEnergyBurned,Sports,2024-01-20,,False,122820
+app_store,APP1070,SwiftSync6,HKWorkoutTypeYoga,Sports,2024-01-20,,False,122820
+app_store,APP1071,IronFlow8,HKQuantityTypeBloodPressureSystolic,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKWorkoutTypeRunning,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKWorkoutTypeSwimming,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKQuantityTypeDietaryWater,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKQuantityTypeBodyFatPercentage,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKQuantityTypeDistanceCycling,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKQuantityTypeBloodPressureDiastolic,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKCategoryTypeSleepAnalysis,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1071,IronFlow8,HKQuantityTypeCyclingFTP,Health & Fitness,2023-11-03,,True,32448
+app_store,APP1072,FitPro5,HKCategoryTypeSleepAnalysis,Health & Fitness,2022-10-05,,True,121754
+app_store,APP1072,FitPro5,HKQuantityTypeBloodGlucose,Health & Fitness,2022-10-05,,True,121754
+app_store,APP1072,FitPro5,HKQuantityTypeDistanceWalkingRunning,Health & Fitness,2022-10-05,,True,121754
+app_store,APP1072,FitPro5,HKQuantityTypeBasalEnergyBurned,Health & Fitness,2022-10-05,,True,121754
+app_store,APP1072,FitPro5,HKQuantityTypeHeartRate,Health & Fitness,2022-10-05,,True,121754
+app_store,APP1072,FitPro5,HKQuantityTypeCyclingFTP,Health & Fitness,2022-10-05,,True,121754
+app_store,APP1073,HealthAI7,HKQuantityTypeDietaryWater,Nutrition,2025-11-14,,True,194631
+app_store,APP1073,HealthAI7,HKQuantityTypeBloodGlucose,Nutrition,2025-11-14,,True,194631
+app_store,APP1073,HealthAI7,HKCategoryTypeSleepAnalysis,Nutrition,2025-11-14,,True,194631
+app_store,APP1073,HealthAI7,HKQuantityTypeCyclingSpeed,Nutrition,2025-11-14,,True,194631
+app_store,APP1074,Run3609,HKQuantityTypeDistanceWalkingRunning,Lifestyle,2022-07-07,,True,224301
+app_store,APP1074,Run3609,HKWorkoutTypeRunning,Lifestyle,2022-07-07,,True,224301
+app_store,APP1074,Run3609,HKQuantityTypeBloodPressureSystolic,Lifestyle,2022-07-07,,True,224301
+app_store,APP1074,Run3609,HKQuantityTypeVO2Max,Lifestyle,2022-07-07,,True,224301
+app_store,APP1074,Run3609,HKCategoryTypeSleepAnalysis,Lifestyle,2022-07-07,,True,224301
+app_store,APP1074,Run3609,HKQuantityTypeAppleStandTime,Lifestyle,2022-07-07,,True,224301
+app_store,APP1074,Run3609,HKQuantityTypeCyclingSpeed,Lifestyle,2022-07-07,,True,224301
+app_store,APP1075,CycleDash2,HKWorkoutTypeHIIT,Health & Fitness,2023-11-04,,True,63900
+app_store,APP1075,CycleDash2,HKQuantityTypeDistanceCycling,Health & Fitness,2023-11-04,,True,63900
+app_store,APP1075,CycleDash2,HKQuantityTypeBodyMass,Health & Fitness,2023-11-04,,True,63900
+app_store,APP1075,CycleDash2,HKQuantityTypeCyclingSpeed,Health & Fitness,2023-11-04,,True,63900
+app_store,APP1076,WorkoutBuddy2,HKQuantityTypeVO2Max,Sports,2025-04-20,,True,37979
+app_store,APP1076,WorkoutBuddy2,HKQuantityTypeBodyFatPercentage,Sports,2025-04-20,,True,37979
+app_store,APP1076,WorkoutBuddy2,HKWorkoutTypeHIIT,Sports,2025-04-20,,True,37979
+app_store,APP1076,WorkoutBuddy2,HKQuantityTypeCyclingCadence,Sports,2025-04-20,,True,37979
+app_store,APP1076,WorkoutBuddy2,HKQuantityTypeCyclingFTP,Sports,2025-04-20,,True,37979
+app_store,APP1077,TrackFit4,HKQuantityTypeWalkingHeartRateAverage,Sports,2025-09-11,,False,194486
+app_store,APP1077,TrackFit4,HKQuantityTypeDistanceWalkingRunning,Sports,2025-09-11,,False,194486
+app_store,APP1077,TrackFit4,HKWorkoutTypeSwimming,Sports,2025-09-11,,False,194486
+app_store,APP1077,TrackFit4,HKQuantityTypeActiveEnergyBurned,Sports,2025-09-11,,False,194486
+app_store,APP1077,TrackFit4,HKQuantityTypeRestingHeartRate,Sports,2025-09-11,,False,194486
+app_store,APP1077,TrackFit4,HKQuantityTypeRespiratoryRate,Sports,2025-09-11,,False,194486
+app_store,APP1077,TrackFit4,HKQuantityTypeBloodPressureSystolic,Sports,2025-09-11,,False,194486
+app_store,APP1078,PulseWay9,HKQuantityTypeBloodGlucose,Health & Fitness,2025-07-20,,True,125612
+app_store,APP1078,PulseWay9,HKWorkoutTypeRunning,Health & Fitness,2025-07-20,,True,125612
+app_store,APP1078,PulseWay9,HKQuantityTypeDistanceWalkingRunning,Health & Fitness,2025-07-20,,True,125612
+app_store,APP1078,PulseWay9,HKQuantityTypeRestingHeartRate,Health & Fitness,2025-07-20,,True,125612
+app_store,APP1078,PulseWay9,HKWorkoutTypeCycling,Health & Fitness,2025-07-20,,True,125612
+app_store,APP1078,PulseWay9,HKQuantityTypeRespiratoryRate,Health & Fitness,2025-07-20,,True,125612
+app_store,APP1078,PulseWay9,HKQuantityTypeActiveEnergyBurned,Health & Fitness,2025-07-20,,True,125612
+app_store,APP1079,VitaPlus7,HKQuantityTypeRespiratoryRate,Lifestyle,2023-03-17,,False,139132
+app_store,APP1079,VitaPlus7,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2023-03-17,,False,139132
+app_store,APP1079,VitaPlus7,HKQuantityTypeDistanceSwimming,Lifestyle,2023-03-17,,False,139132
+app_store,APP1079,VitaPlus7,HKQuantityTypeBloodGlucose,Lifestyle,2023-03-17,,False,139132
+app_store,APP1079,VitaPlus7,HKQuantityTypeDistanceWalkingRunning,Lifestyle,2023-03-17,,False,139132
+app_store,APP1080,ActiveZone5,HKQuantityTypeBloodGlucose,Lifestyle,2022-06-24,,False,118932
+app_store,APP1080,ActiveZone5,HKWorkoutTypeSwimming,Lifestyle,2022-06-24,,False,118932
+app_store,APP1080,ActiveZone5,HKQuantityTypeDistanceWalkingRunning,Lifestyle,2022-06-24,,False,118932
+app_store,APP1080,ActiveZone5,HKQuantityTypeOxygenSaturation,Lifestyle,2022-06-24,,False,118932
+app_store,APP1080,ActiveZone5,HKQuantityTypeDietaryEnergyConsumed,Lifestyle,2022-06-24,,False,118932
+app_store,APP1080,ActiveZone5,HKQuantityTypeAppleExerciseTime,Lifestyle,2022-06-24,,False,118932
+app_store,APP1080,ActiveZone5,HKWorkoutTypeRunning,Lifestyle,2022-06-24,,False,118932
+app_store,APP1081,ZenMax3,HKQuantityTypeDistanceCycling,Sports,2022-04-16,,True,145899
+app_store,APP1082,StrongCore6,HKQuantityTypeBasalEnergyBurned,Sports,2025-03-21,,False,133065
+app_store,APP1082,StrongCore6,HKWorkoutTypeRunning,Sports,2025-03-21,,False,133065
+app_store,APP1082,StrongCore6,HKQuantityTypeRestingHeartRate,Sports,2025-03-21,,False,133065
+app_store,APP1082,StrongCore6,HKQuantityTypeBodyMassIndex,Sports,2025-03-21,,False,133065
+app_store,APP1083,CardioLog82,HKQuantityTypeStepCount,Nutrition,2025-09-08,,True,217488
+app_store,APP1083,CardioLog82,HKQuantityTypeFlightsClimbed,Nutrition,2025-09-08,,True,217488
+app_store,APP1083,CardioLog82,HKQuantityTypeBodyFatPercentage,Nutrition,2025-09-08,,True,217488
+app_store,APP1083,CardioLog82,HKWorkoutTypeCycling,Nutrition,2025-09-08,,True,217488
+app_store,APP1083,CardioLog82,HKWorkoutTypeYoga,Nutrition,2025-09-08,,True,217488
+app_store,APP1083,CardioLog82,HKQuantityTypeCyclingCadence,Nutrition,2025-09-08,,True,217488
+app_store,APP1084,StepGo4,HKQuantityTypeBloodPressureDiastolic,Health & Fitness,2022-06-23,,False,139112
+app_store,APP1084,StepGo4,HKQuantityTypeBloodGlucose,Health & Fitness,2022-06-23,,False,139112
+app_store,APP1084,StepGo4,HKQuantityTypeRespiratoryRate,Health & Fitness,2022-06-23,,False,139112
+app_store,APP1084,StepGo4,HKQuantityTypeOxygenSaturation,Health & Fitness,2022-06-23,,False,139112
+app_store,APP1085,MoveApp44,HKQuantityTypeRespiratoryRate,Nutrition,2022-08-16,,False,21436
+app_store,APP1085,MoveApp44,HKWorkoutTypeRunning,Nutrition,2022-08-16,,False,21436
+app_store,APP1085,MoveApp44,HKQuantityTypeBloodGlucose,Nutrition,2022-08-16,,False,21436
+app_store,APP1085,MoveApp44,HKQuantityTypeRestingHeartRate,Nutrition,2022-08-16,,False,21436
+app_store,APP1085,MoveApp44,HKQuantityTypeDistanceSwimming,Nutrition,2022-08-16,,False,21436
+app_store,APP1086,EndureTracker9,HKQuantityTypeBloodPressureDiastolic,Nutrition,2023-11-03,,False,11955
+app_store,APP1086,EndureTracker9,HKQuantityTypeDistanceSwimming,Nutrition,2023-11-03,,False,11955
+app_store,APP1086,EndureTracker9,HKQuantityTypeHeartRate,Nutrition,2023-11-03,,False,11955
+app_store,APP1086,EndureTracker9,HKQuantityTypeStepCount,Nutrition,2023-11-03,,False,11955
+app_store,APP1087,CoreLab9,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2024-07-30,,True,99719
+app_store,APP1087,CoreLab9,HKQuantityTypeVO2Max,Lifestyle,2024-07-30,,True,99719
+app_store,APP1087,CoreLab9,HKQuantityTypeAppleExerciseTime,Lifestyle,2024-07-30,,True,99719
+app_store,APP1087,CoreLab9,HKWorkoutTypeRunning,Lifestyle,2024-07-30,,True,99719
+app_store,APP1087,CoreLab9,HKQuantityTypeCyclingPower,Lifestyle,2024-07-30,,True,99719
+app_store,APP1087,CoreLab9,HKQuantityTypeCyclingFTP,Lifestyle,2024-07-30,,True,99719
+app_store,APP1088,PeakMate7,HKQuantityTypeHeight,Nutrition,2023-05-14,,False,106067
+app_store,APP1088,PeakMate7,HKQuantityTypeDistanceWalkingRunning,Nutrition,2023-05-14,,False,106067
+app_store,APP1088,PeakMate7,HKQuantityTypeBloodPressureDiastolic,Nutrition,2023-05-14,,False,106067
+app_store,APP1088,PeakMate7,HKQuantityTypeStepCount,Nutrition,2023-05-14,,False,106067
+app_store,APP1088,PeakMate7,HKQuantityTypeOxygenSaturation,Nutrition,2023-05-14,,False,106067
+app_store,APP1088,PeakMate7,HKQuantityTypeFlightsClimbed,Nutrition,2023-05-14,,False,106067
+app_store,APP1088,PeakMate7,HKQuantityTypeDistanceSwimming,Nutrition,2023-05-14,,False,106067
+app_store,APP1089,StrideLife83,HKQuantityTypeBodyMassIndex,Lifestyle,2025-08-14,,False,195558
+app_store,APP1089,StrideLife83,HKQuantityTypeOxygenSaturation,Lifestyle,2025-08-14,,False,195558
+app_store,APP1089,StrideLife83,HKWorkoutTypeYoga,Lifestyle,2025-08-14,,False,195558
+app_store,APP1089,StrideLife83,HKQuantityTypeFlightsClimbed,Lifestyle,2025-08-14,,False,195558
+app_store,APP1089,StrideLife83,HKQuantityTypeActiveEnergyBurned,Lifestyle,2025-08-14,,False,195558
+app_store,APP1089,StrideLife83,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2025-08-14,,False,195558
+app_store,APP1090,FlexHub5,HKQuantityTypeDistanceSwimming,Health & Fitness,2025-02-28,,True,51763
+app_store,APP1090,FlexHub5,HKQuantityTypeBasalEnergyBurned,Health & Fitness,2025-02-28,,True,51763
+app_store,APP1090,FlexHub5,HKWorkoutTypeYoga,Health & Fitness,2025-02-28,,True,51763
+app_store,APP1090,FlexHub5,HKQuantityTypeCyclingPower,Health & Fitness,2025-02-28,,True,51763
+app_store,APP1091,LiftNow9,HKQuantityTypeAppleStandTime,Nutrition,2024-11-05,,False,163764
+app_store,APP1091,LiftNow9,HKCategoryTypeSleepAnalysis,Nutrition,2024-11-05,,False,163764
+app_store,APP1091,LiftNow9,HKQuantityTypeOxygenSaturation,Nutrition,2024-11-05,,False,163764
+app_store,APP1091,LiftNow9,HKQuantityTypeBasalEnergyBurned,Nutrition,2024-11-05,,False,163764
+app_store,APP1091,LiftNow9,HKQuantityTypeRespiratoryRate,Nutrition,2024-11-05,,False,163764
+app_store,APP1091,LiftNow9,HKQuantityTypeActiveEnergyBurned,Nutrition,2024-11-05,,False,163764
+app_store,APP1092,BurnLink9,HKQuantityTypeActiveEnergyBurned,Lifestyle,2024-07-10,,False,96712
+app_store,APP1092,BurnLink9,HKCategoryTypeSleepAnalysis,Lifestyle,2024-07-10,,False,96712
+app_store,APP1092,BurnLink9,HKQuantityTypeAppleStandTime,Lifestyle,2024-07-10,,False,96712
+app_store,APP1092,BurnLink9,HKQuantityTypeDistanceSwimming,Lifestyle,2024-07-10,,False,96712
+app_store,APP1092,BurnLink9,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2024-07-10,,False,96712
+app_store,APP1093,PaceCoach5,HKQuantityTypeHeartRate,Sports,2022-03-22,,True,131480
+app_store,APP1093,PaceCoach5,HKQuantityTypeRespiratoryRate,Sports,2022-03-22,,True,131480
+app_store,APP1093,PaceCoach5,HKQuantityTypeDistanceWalkingRunning,Sports,2022-03-22,,True,131480
+app_store,APP1093,PaceCoach5,HKQuantityTypeCyclingFTP,Sports,2022-03-22,,True,131480
+app_store,APP1094,SwiftSync99,HKQuantityTypeBloodPressureSystolic,Nutrition,2022-07-13,,True,41664
+app_store,APP1094,SwiftSync99,HKQuantityTypeHeight,Nutrition,2022-07-13,,True,41664
+app_store,APP1094,SwiftSync99,HKQuantityTypeBloodPressureDiastolic,Nutrition,2022-07-13,,True,41664
+app_store,APP1094,SwiftSync99,HKQuantityTypeBloodGlucose,Nutrition,2022-07-13,,True,41664
+app_store,APP1094,SwiftSync99,HKWorkoutTypeYoga,Nutrition,2022-07-13,,True,41664
+app_store,APP1094,SwiftSync99,HKQuantityTypeOxygenSaturation,Nutrition,2022-07-13,,True,41664
+app_store,APP1094,SwiftSync99,HKQuantityTypeCyclingPower,Nutrition,2022-07-13,,True,41664
+app_store,APP1095,IronFlow86,HKQuantityTypeOxygenSaturation,Sports,2022-09-22,,True,172164
+app_store,APP1095,IronFlow86,HKQuantityTypeActiveEnergyBurned,Sports,2022-09-22,,True,172164
+app_store,APP1095,IronFlow86,HKQuantityTypeDistanceCycling,Sports,2022-09-22,,True,172164
+app_store,APP1096,FitPro3,HKQuantityTypeAppleExerciseTime,Sports,2024-01-13,,True,168737
+app_store,APP1096,FitPro3,HKQuantityTypeBasalEnergyBurned,Sports,2024-01-13,,True,168737
+app_store,APP1096,FitPro3,HKWorkoutTypeRunning,Sports,2024-01-13,,True,168737
+app_store,APP1096,FitPro3,HKWorkoutTypeCycling,Sports,2024-01-13,,True,168737
+app_store,APP1096,FitPro3,HKWorkoutTypeSwimming,Sports,2024-01-13,,True,168737
+app_store,APP1096,FitPro3,HKQuantityTypeAppleStandTime,Sports,2024-01-13,,True,168737
+app_store,APP1096,FitPro3,HKQuantityTypeCyclingPower,Sports,2024-01-13,,True,168737
+app_store,APP1097,HealthAI57,HKQuantityTypeActiveEnergyBurned,Lifestyle,2022-03-19,,False,36111
+app_store,APP1097,HealthAI57,HKQuantityTypeHeight,Lifestyle,2022-03-19,,False,36111
+app_store,APP1097,HealthAI57,HKQuantityTypeAppleStandTime,Lifestyle,2022-03-19,,False,36111
+app_store,APP1098,Run3604,HKQuantityTypeAppleExerciseTime,Nutrition,2025-10-17,,True,42582
+app_store,APP1098,Run3604,HKWorkoutTypeCycling,Nutrition,2025-10-17,,True,42582
+app_store,APP1098,Run3604,HKWorkoutTypeYoga,Nutrition,2025-10-17,,True,42582
+app_store,APP1098,Run3604,HKQuantityTypeCyclingFTP,Nutrition,2025-10-17,,True,42582
+app_store,APP1099,CycleDash9,HKQuantityTypeBodyMassIndex,Nutrition,2024-10-26,,True,196274
+app_store,APP1099,CycleDash9,HKQuantityTypeVO2Max,Nutrition,2024-10-26,,True,196274
+app_store,APP1099,CycleDash9,HKQuantityTypeDietaryEnergyConsumed,Nutrition,2024-10-26,,True,196274
+app_store,APP1099,CycleDash9,HKQuantityTypeHeight,Nutrition,2024-10-26,,True,196274
+app_store,APP1099,CycleDash9,HKWorkoutTypeHIIT,Nutrition,2024-10-26,,True,196274
+app_store,APP1099,CycleDash9,HKQuantityTypeRestingHeartRate,Nutrition,2024-10-26,,True,196274
+app_store,APP1099,CycleDash9,HKQuantityTypeBodyMass,Nutrition,2024-10-26,,True,196274
+app_store,APP1099,CycleDash9,HKQuantityTypeBloodPressureSystolic,Nutrition,2024-10-26,,True,196274
+app_store,APP1100,WorkoutBuddy4,HKQuantityTypeHeartRate,Medical,2022-06-21,,False,36330
+app_store,APP1100,WorkoutBuddy4,HKCategoryTypeSleepAnalysis,Medical,2022-06-21,,False,36330
+app_store,APP1100,WorkoutBuddy4,HKQuantityTypeRestingHeartRate,Medical,2022-06-21,,False,36330
+app_store,APP1100,WorkoutBuddy4,HKQuantityTypeAppleStandTime,Medical,2022-06-21,,False,36330
+app_store,APP1100,WorkoutBuddy4,HKQuantityTypeBloodPressureSystolic,Medical,2022-06-21,,False,36330
+app_store,APP1101,TrackFit69,HKQuantityTypeDietaryEnergyConsumed,Nutrition,2024-10-25,,False,114730
+app_store,APP1101,TrackFit69,HKQuantityTypeBodyMassIndex,Nutrition,2024-10-25,,False,114730
+app_store,APP1102,PulseWay83,HKQuantityTypeAppleExerciseTime,Sports,2025-11-26,,True,83591
+app_store,APP1102,PulseWay83,HKWorkoutTypeCycling,Sports,2025-11-26,,True,83591
+app_store,APP1103,VitaPlus9,HKQuantityTypeStepCount,Lifestyle,2022-08-16,,False,237515
+app_store,APP1103,VitaPlus9,HKQuantityTypeBodyFatPercentage,Lifestyle,2022-08-16,,False,237515
+app_store,APP1104,ActiveZone56,HKQuantityTypeActiveEnergyBurned,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1104,ActiveZone56,HKQuantityTypeDistanceWalkingRunning,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1104,ActiveZone56,HKQuantityTypeAppleExerciseTime,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1104,ActiveZone56,HKQuantityTypeRestingHeartRate,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1104,ActiveZone56,HKQuantityTypeDistanceSwimming,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1104,ActiveZone56,HKQuantityTypeVO2Max,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1104,ActiveZone56,HKQuantityTypeStepCount,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1104,ActiveZone56,HKCategoryTypeSleepAnalysis,Health & Fitness,2023-12-24,,False,110104
+app_store,APP1105,ZenMax8,HKQuantityTypeActiveEnergyBurned,Medical,2023-06-04,,False,22493
+app_store,APP1105,ZenMax8,HKQuantityTypeWalkingHeartRateAverage,Medical,2023-06-04,,False,22493
+app_store,APP1105,ZenMax8,HKQuantityTypeVO2Max,Medical,2023-06-04,,False,22493
+app_store,APP1105,ZenMax8,HKQuantityTypeDietaryWater,Medical,2023-06-04,,False,22493
+app_store,APP1105,ZenMax8,HKWorkoutTypeHIIT,Medical,2023-06-04,,False,22493
+app_store,APP1105,ZenMax8,HKQuantityTypeAppleExerciseTime,Medical,2023-06-04,,False,22493
+app_store,APP1106,StrongCore7,HKWorkoutTypeYoga,Health & Fitness,2025-11-03,,True,192186
+app_store,APP1106,StrongCore7,HKQuantityTypeDistanceCycling,Health & Fitness,2025-11-03,,True,192186
+app_store,APP1106,StrongCore7,HKQuantityTypeCyclingCadence,Health & Fitness,2025-11-03,,True,192186
+app_store,APP1107,CardioLog9,HKQuantityTypeHeartRate,Medical,2022-03-16,,False,16591
+app_store,APP1107,CardioLog9,HKQuantityTypeHeight,Medical,2022-03-16,,False,16591
+app_store,APP1107,CardioLog9,HKQuantityTypeBodyMass,Medical,2022-03-16,,False,16591
+app_store,APP1107,CardioLog9,HKQuantityTypeDietaryEnergyConsumed,Medical,2022-03-16,,False,16591
+app_store,APP1107,CardioLog9,HKWorkoutTypeHIIT,Medical,2022-03-16,,False,16591
+app_store,APP1107,CardioLog9,HKQuantityTypeAppleStandTime,Medical,2022-03-16,,False,16591
+app_store,APP1107,CardioLog9,HKQuantityTypeAppleExerciseTime,Medical,2022-03-16,,False,16591
+app_store,APP1107,CardioLog9,HKQuantityTypeOxygenSaturation,Medical,2022-03-16,,False,16591
+app_store,APP1108,StepGo5,HKQuantityTypeAppleStandTime,Sports,2024-06-19,,False,204742
+app_store,APP1109,MoveApp8,HKQuantityTypeBloodPressureSystolic,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKWorkoutTypeHIIT,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKQuantityTypeWalkingHeartRateAverage,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKQuantityTypeBodyFatPercentage,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKQuantityTypeDietaryWater,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKQuantityTypeActiveEnergyBurned,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKWorkoutTypeSwimming,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKQuantityTypeBloodGlucose,Sports,2022-07-30,,True,130126
+app_store,APP1109,MoveApp8,HKQuantityTypeCyclingSpeed,Sports,2022-07-30,,True,130126
+app_store,APP1110,EndureTracker66,HKWorkoutTypeCycling,Lifestyle,2023-07-17,,True,111753
+app_store,APP1110,EndureTracker66,HKQuantityTypeRespiratoryRate,Lifestyle,2023-07-17,,True,111753
+app_store,APP1110,EndureTracker66,HKQuantityTypeBloodPressureSystolic,Lifestyle,2023-07-17,,True,111753
+app_store,APP1111,CoreLab23,HKQuantityTypeStepCount,Lifestyle,2024-01-12,,True,210052
+app_store,APP1111,CoreLab23,HKQuantityTypeBasalEnergyBurned,Lifestyle,2024-01-12,,True,210052
+app_store,APP1111,CoreLab23,HKQuantityTypeAppleStandTime,Lifestyle,2024-01-12,,True,210052
+app_store,APP1111,CoreLab23,HKQuantityTypeCyclingCadence,Lifestyle,2024-01-12,,True,210052
+app_store,APP1111,CoreLab23,HKQuantityTypeCyclingFTP,Lifestyle,2024-01-12,,True,210052
+app_store,APP1112,PeakMate24,HKWorkoutTypeYoga,Lifestyle,2024-11-26,,True,97571
+app_store,APP1112,PeakMate24,HKQuantityTypeActiveEnergyBurned,Lifestyle,2024-11-26,,True,97571
+app_store,APP1112,PeakMate24,HKQuantityTypeDistanceCycling,Lifestyle,2024-11-26,,True,97571
+app_store,APP1112,PeakMate24,HKQuantityTypeBasalEnergyBurned,Lifestyle,2024-11-26,,True,97571
+app_store,APP1112,PeakMate24,HKQuantityTypeWalkingHeartRateAverage,Lifestyle,2024-11-26,,True,97571
+app_store,APP1112,PeakMate24,HKQuantityTypeBloodPressureSystolic,Lifestyle,2024-11-26,,True,97571
+app_store,APP1112,PeakMate24,HKQuantityTypeBloodPressureDiastolic,Lifestyle,2024-11-26,,True,97571
+app_store,APP1112,PeakMate24,HKQuantityTypeOxygenSaturation,Lifestyle,2024-11-26,,True,97571
+app_store,APP1113,StrideLife3,HKQuantityTypeBodyMass,Sports,2025-10-28,,True,184609
+app_store,APP1113,StrideLife3,HKQuantityTypeDistanceSwimming,Sports,2025-10-28,,True,184609
+app_store,APP1113,StrideLife3,HKQuantityTypeHeight,Sports,2025-10-28,,True,184609
+app_store,APP1113,StrideLife3,HKWorkoutTypeCycling,Sports,2025-10-28,,True,184609
+app_store,APP1113,StrideLife3,HKQuantityTypeRestingHeartRate,Sports,2025-10-28,,True,184609
+app_store,APP1113,StrideLife3,HKQuantityTypeDietaryEnergyConsumed,Sports,2025-10-28,,True,184609
+app_store,APP1113,StrideLife3,HKQuantityTypeDistanceWalkingRunning,Sports,2025-10-28,,True,184609
+app_store,APP1113,StrideLife3,HKQuantityTypeBasalEnergyBurned,Sports,2025-10-28,,True,184609
+app_store,APP1114,FlexHub7,HKQuantityTypeDietaryWater,Sports,2022-09-06,,True,144228
+app_store,APP1114,FlexHub7,HKQuantityTypeHeight,Sports,2022-09-06,,True,144228
+app_store,APP1114,FlexHub7,HKQuantityTypeAppleStandTime,Sports,2022-09-06,,True,144228
+app_store,APP1114,FlexHub7,HKQuantityTypeFlightsClimbed,Sports,2022-09-06,,True,144228
+app_store,APP1114,FlexHub7,HKWorkoutTypeCycling,Sports,2022-09-06,,True,144228
+app_store,APP1115,LiftNow4,HKQuantityTypeVO2Max,Medical,2024-12-12,,True,6940
+app_store,APP1115,LiftNow4,HKQuantityTypeDistanceCycling,Medical,2024-12-12,,True,6940
+app_store,APP1115,LiftNow4,HKQuantityTypeBloodPressureSystolic,Medical,2024-12-12,,True,6940
+app_store,APP1115,LiftNow4,HKQuantityTypeRespiratoryRate,Medical,2024-12-12,,True,6940
+app_store,APP1115,LiftNow4,HKWorkoutTypeHIIT,Medical,2024-12-12,,True,6940
+app_store,APP1115,LiftNow4,HKQuantityTypeDietaryEnergyConsumed,Medical,2024-12-12,,True,6940
+app_store,APP1115,LiftNow4,HKQuantityTypeCyclingCadence,Medical,2024-12-12,,True,6940
+app_store,APP1116,BurnLink83,HKQuantityTypeRespiratoryRate,Medical,2023-01-08,,False,168435
+app_store,APP1116,BurnLink83,HKWorkoutTypeRunning,Medical,2023-01-08,,False,168435
+app_store,APP1117,PaceCoach4,HKQuantityTypeAppleExerciseTime,Lifestyle,2023-12-10,,False,227646
+app_store,APP1118,SwiftSync63,HKQuantityTypeBasalEnergyBurned,Sports,2025-09-11,,True,144449
+app_store,APP1118,SwiftSync63,HKCategoryTypeSleepAnalysis,Sports,2025-09-11,,True,144449
+app_store,APP1118,SwiftSync63,HKQuantityTypeHeight,Sports,2025-09-11,,True,144449
+app_store,APP1118,SwiftSync63,HKQuantityTypeDistanceSwimming,Sports,2025-09-11,,True,144449
+app_store,APP1118,SwiftSync63,HKQuantityTypeVO2Max,Sports,2025-09-11,,True,144449
+app_store,APP1118,SwiftSync63,HKQuantityTypeCyclingSpeed,Sports,2025-09-11,,True,144449
+app_store,APP1119,IronFlow7,HKQuantityTypeActiveEnergyBurned,Nutrition,2024-05-03,,True,226485
+app_store,APP1119,IronFlow7,HKQuantityTypeCyclingSpeed,Nutrition,2024-05-03,,True,226485
+developer_forum,THREAD5000,Authorization issue with RestingHeartRate,HKQuantityTypeRestingHeartRate,watchOS,2025-04-03,neutral,False,7
+developer_forum,THREAD5001,WWDC23: new cycling data types — anyone using BloodGlucose?,HKQuantityTypeBloodGlucose,SwiftUI,2023-08-26,neutral,True,13
+developer_forum,THREAD5001,WWDC23: new cycling data types — anyone using BloodGlucose?,HKQuantityTypeRestingHeartRate,SwiftUI,2023-08-26,neutral,True,13
+developer_forum,THREAD5001,WWDC23: new cycling data types — anyone using BloodGlucose?,HKQuantityTypeRespiratoryRate,SwiftUI,2023-08-26,neutral,True,13
+developer_forum,THREAD5001,WWDC23: new cycling data types — anyone using BloodGlucose?,HKQuantityTypeBodyMass,SwiftUI,2023-08-26,neutral,True,13
+developer_forum,THREAD5001,WWDC23: new cycling data types — anyone using BloodGlucose?,HKQuantityTypeCyclingPower,SwiftUI,2023-08-26,neutral,True,13
+developer_forum,THREAD5002,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeRespiratoryRate,SwiftUI,2024-11-12,neutral,True,20
+developer_forum,THREAD5002,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeDistanceWalkingRunning,SwiftUI,2024-11-12,neutral,True,20
+developer_forum,THREAD5002,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeCyclingPower,SwiftUI,2024-11-12,neutral,True,20
+developer_forum,THREAD5002,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeCyclingCadence,SwiftUI,2024-11-12,neutral,True,20
+developer_forum,THREAD5003,How to read BodyMass from HealthKit?,HKQuantityTypeBodyMass,watchOS,2021-12-02,neutral,False,30
+developer_forum,THREAD5003,How to read BodyMass from HealthKit?,HKWorkoutTypeYoga,watchOS,2021-12-02,neutral,False,30
+developer_forum,THREAD5003,How to read BodyMass from HealthKit?,HKQuantityTypeFlightsClimbed,watchOS,2021-12-02,neutral,False,30
+developer_forum,THREAD5004,How to read HeartRate from HealthKit?,HKQuantityTypeHeartRate,iOS,2022-01-07,neutral,False,46
+developer_forum,THREAD5004,How to read HeartRate from HealthKit?,HKQuantityTypeHeight,iOS,2022-01-07,neutral,False,46
+developer_forum,THREAD5004,How to read HeartRate from HealthKit?,HKQuantityTypeRestingHeartRate,iOS,2022-01-07,neutral,False,46
+developer_forum,THREAD5005,Unit conversion problems with HeartRate,HKQuantityTypeHeartRate,Fitness,2025-09-13,negative,False,79
+developer_forum,THREAD5005,Unit conversion problems with HeartRate,HKQuantityTypeBloodPressureDiastolic,Fitness,2025-09-13,negative,False,79
+developer_forum,THREAD5005,Unit conversion problems with HeartRate,HKQuantityTypeDistanceCycling,Fitness,2025-09-13,negative,False,79
+developer_forum,THREAD5006,WWDC23: new cycling data types — anyone using BasalEnergyBurned?,HKQuantityTypeBasalEnergyBurned,Fitness,2025-08-25,neutral,False,51
+developer_forum,THREAD5007,Best practices for writing HeartRate samples,HKQuantityTypeHeartRate,SwiftUI,2024-10-24,positive,True,78
+developer_forum,THREAD5007,Best practices for writing HeartRate samples,HKQuantityTypeCyclingSpeed,SwiftUI,2024-10-24,positive,True,78
+developer_forum,THREAD5008,Background delivery for BloodPressureDiastolic not working,HKQuantityTypeBloodPressureDiastolic,SwiftUI,2024-02-29,neutral,False,2
+developer_forum,THREAD5008,Background delivery for BloodPressureDiastolic not working,HKQuantityTypeDistanceSwimming,SwiftUI,2024-02-29,neutral,False,2
+developer_forum,THREAD5009,How to read Running from HealthKit?,HKWorkoutTypeRunning,Fitness,2024-10-05,neutral,False,74
+developer_forum,THREAD5009,How to read Running from HealthKit?,HKQuantityTypeDistanceWalkingRunning,Fitness,2024-10-05,neutral,False,74
+developer_forum,THREAD5009,How to read Running from HealthKit?,HKQuantityTypeBloodGlucose,Fitness,2024-10-05,neutral,False,74
+developer_forum,THREAD5010,Performance issues querying Swimming over large date ranges,HKWorkoutTypeSwimming,watchOS,2022-03-30,neutral,True,14
+developer_forum,THREAD5010,Performance issues querying Swimming over large date ranges,HKQuantityTypeHeartRate,watchOS,2022-03-30,neutral,True,14
+developer_forum,THREAD5010,Performance issues querying Swimming over large date ranges,HKQuantityTypeCyclingPower,watchOS,2022-03-30,neutral,True,14
+developer_forum,THREAD5011,SwiftUI + HealthKit: displaying RespiratoryRate in charts,HKQuantityTypeRespiratoryRate,SwiftUI,2024-01-22,neutral,True,71
+developer_forum,THREAD5011,SwiftUI + HealthKit: displaying RespiratoryRate in charts,HKQuantityTypeCyclingPower,SwiftUI,2024-01-22,neutral,True,71
+developer_forum,THREAD5012,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeWalkingHeartRateAverage,Fitness,2024-11-01,neutral,False,35
+developer_forum,THREAD5012,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeBloodPressureDiastolic,Fitness,2024-11-01,neutral,False,35
+developer_forum,THREAD5012,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeOxygenSaturation,Fitness,2024-11-01,neutral,False,35
+developer_forum,THREAD5012,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeFlightsClimbed,Fitness,2024-11-01,neutral,False,35
+developer_forum,THREAD5013,WWDC23: new cycling data types — anyone using BodyMassIndex?,HKQuantityTypeBodyMassIndex,iOS,2024-07-22,neutral,True,69
+developer_forum,THREAD5013,WWDC23: new cycling data types — anyone using BodyMassIndex?,HKQuantityTypeHeight,iOS,2024-07-22,neutral,True,69
+developer_forum,THREAD5013,WWDC23: new cycling data types — anyone using BodyMassIndex?,HKWorkoutTypeYoga,iOS,2024-07-22,neutral,True,69
+developer_forum,THREAD5013,WWDC23: new cycling data types — anyone using BodyMassIndex?,HKQuantityTypeCyclingPower,iOS,2024-07-22,neutral,True,69
+developer_forum,THREAD5014,Unit conversion problems with AppleExerciseTime,HKQuantityTypeAppleExerciseTime,SwiftUI,2025-02-03,negative,True,68
+developer_forum,THREAD5014,Unit conversion problems with AppleExerciseTime,HKQuantityTypeBloodPressureSystolic,SwiftUI,2025-02-03,negative,True,68
+developer_forum,THREAD5014,Unit conversion problems with AppleExerciseTime,HKWorkoutTypeYoga,SwiftUI,2025-02-03,negative,True,68
+developer_forum,THREAD5014,Unit conversion problems with AppleExerciseTime,HKWorkoutTypeHIIT,SwiftUI,2025-02-03,negative,True,68
+developer_forum,THREAD5014,Unit conversion problems with AppleExerciseTime,HKQuantityTypeCyclingSpeed,SwiftUI,2025-02-03,negative,True,68
+developer_forum,THREAD5014,Unit conversion problems with AppleExerciseTime,HKQuantityTypeCyclingPower,SwiftUI,2025-02-03,negative,True,68
+developer_forum,THREAD5014,Unit conversion problems with AppleExerciseTime,HKQuantityTypeCyclingFTP,SwiftUI,2025-02-03,negative,True,68
+developer_forum,THREAD5015,Authorization issue with BasalEnergyBurned,HKQuantityTypeBasalEnergyBurned,iOS,2024-12-28,neutral,True,42
+developer_forum,THREAD5015,Authorization issue with BasalEnergyBurned,HKQuantityTypeDistanceWalkingRunning,iOS,2024-12-28,neutral,True,42
+developer_forum,THREAD5015,Authorization issue with BasalEnergyBurned,HKQuantityTypeDistanceSwimming,iOS,2024-12-28,neutral,True,42
+developer_forum,THREAD5015,Authorization issue with BasalEnergyBurned,HKQuantityTypeCyclingPower,iOS,2024-12-28,neutral,True,42
+developer_forum,THREAD5015,Authorization issue with BasalEnergyBurned,HKQuantityTypeCyclingCadence,iOS,2024-12-28,neutral,True,42
+developer_forum,THREAD5016,Performance issues querying Running over large date ranges,HKWorkoutTypeRunning,SwiftUI,2025-01-28,neutral,True,36
+developer_forum,THREAD5016,Performance issues querying Running over large date ranges,HKQuantityTypeCyclingPower,SwiftUI,2025-01-28,neutral,True,36
+developer_forum,THREAD5017,How to read SleepAnalysis from HealthKit?,HKCategoryTypeSleepAnalysis,iOS,2022-05-25,neutral,True,4
+developer_forum,THREAD5017,How to read SleepAnalysis from HealthKit?,HKQuantityTypeHeartRate,iOS,2022-05-25,neutral,True,4
+developer_forum,THREAD5017,How to read SleepAnalysis from HealthKit?,HKQuantityTypeDietaryEnergyConsumed,iOS,2022-05-25,neutral,True,4
+developer_forum,THREAD5017,How to read SleepAnalysis from HealthKit?,HKQuantityTypeCyclingCadence,iOS,2022-05-25,neutral,True,4
+developer_forum,THREAD5018,HealthKit FlightsClimbed returning nil on watchOS,HKQuantityTypeFlightsClimbed,Fitness,2023-04-18,neutral,True,69
+developer_forum,THREAD5018,HealthKit FlightsClimbed returning nil on watchOS,HKQuantityTypeDietaryEnergyConsumed,Fitness,2023-04-18,neutral,True,69
+developer_forum,THREAD5018,HealthKit FlightsClimbed returning nil on watchOS,HKWorkoutTypeSwimming,Fitness,2023-04-18,neutral,True,69
+developer_forum,THREAD5018,HealthKit FlightsClimbed returning nil on watchOS,HKQuantityTypeAppleStandTime,Fitness,2023-04-18,neutral,True,69
+developer_forum,THREAD5018,HealthKit FlightsClimbed returning nil on watchOS,HKQuantityTypeCyclingCadence,Fitness,2023-04-18,neutral,True,69
+developer_forum,THREAD5019,Unit conversion problems with DietaryWater,HKQuantityTypeDietaryWater,SwiftUI,2025-01-18,negative,True,43
+developer_forum,THREAD5019,Unit conversion problems with DietaryWater,HKQuantityTypeBasalEnergyBurned,SwiftUI,2025-01-18,negative,True,43
+developer_forum,THREAD5019,Unit conversion problems with DietaryWater,HKQuantityTypeAppleStandTime,SwiftUI,2025-01-18,negative,True,43
+developer_forum,THREAD5019,Unit conversion problems with DietaryWater,HKQuantityTypeWalkingHeartRateAverage,SwiftUI,2025-01-18,negative,True,43
+developer_forum,THREAD5019,Unit conversion problems with DietaryWater,HKQuantityTypeCyclingPower,SwiftUI,2025-01-18,negative,True,43
+developer_forum,THREAD5019,Unit conversion problems with DietaryWater,HKQuantityTypeCyclingCadence,SwiftUI,2025-01-18,negative,True,43
+developer_forum,THREAD5019,Unit conversion problems with DietaryWater,HKQuantityTypeCyclingFTP,SwiftUI,2025-01-18,negative,True,43
+developer_forum,THREAD5020,HealthKit FlightsClimbed returning nil on watchOS,HKQuantityTypeFlightsClimbed,SwiftUI,2023-08-30,neutral,False,61
+developer_forum,THREAD5020,HealthKit FlightsClimbed returning nil on watchOS,HKQuantityTypeDistanceSwimming,SwiftUI,2023-08-30,neutral,False,61
+developer_forum,THREAD5021,SwiftUI + HealthKit: displaying StepCount in charts,HKQuantityTypeStepCount,watchOS,2025-06-20,neutral,False,46
+developer_forum,THREAD5021,SwiftUI + HealthKit: displaying StepCount in charts,HKQuantityTypeBodyFatPercentage,watchOS,2025-06-20,neutral,False,46
+developer_forum,THREAD5022,Running not syncing between devices,HKWorkoutTypeRunning,watchOS,2025-04-14,neutral,True,28
+developer_forum,THREAD5022,Running not syncing between devices,HKQuantityTypeCyclingSpeed,watchOS,2025-04-14,neutral,True,28
+developer_forum,THREAD5023,Unit conversion problems with RestingHeartRate,HKQuantityTypeRestingHeartRate,HealthKit,2025-08-30,negative,False,76
+developer_forum,THREAD5023,Unit conversion problems with RestingHeartRate,HKQuantityTypeBasalEnergyBurned,HealthKit,2025-08-30,negative,False,76
+developer_forum,THREAD5024,Authorization issue with WalkingHeartRateAverage,HKQuantityTypeWalkingHeartRateAverage,iOS,2024-08-16,neutral,True,66
+developer_forum,THREAD5024,Authorization issue with WalkingHeartRateAverage,HKWorkoutTypeCycling,iOS,2024-08-16,neutral,True,66
+developer_forum,THREAD5024,Authorization issue with WalkingHeartRateAverage,HKQuantityTypeBloodPressureSystolic,iOS,2024-08-16,neutral,True,66
+developer_forum,THREAD5024,Authorization issue with WalkingHeartRateAverage,HKQuantityTypeActiveEnergyBurned,iOS,2024-08-16,neutral,True,66
+developer_forum,THREAD5024,Authorization issue with WalkingHeartRateAverage,HKQuantityTypeCyclingPower,iOS,2024-08-16,neutral,True,66
+developer_forum,THREAD5025,How to read Running from HealthKit?,HKWorkoutTypeRunning,HealthKit,2023-12-16,neutral,True,72
+developer_forum,THREAD5025,How to read Running from HealthKit?,HKQuantityTypeCyclingSpeed,HealthKit,2023-12-16,neutral,True,72
+developer_forum,THREAD5025,How to read Running from HealthKit?,HKQuantityTypeCyclingCadence,HealthKit,2023-12-16,neutral,True,72
+developer_forum,THREAD5026,HealthKit Running returning nil on watchOS,HKWorkoutTypeRunning,HealthKit,2021-09-01,neutral,True,69
+developer_forum,THREAD5026,HealthKit Running returning nil on watchOS,HKWorkoutTypeHIIT,HealthKit,2021-09-01,neutral,True,69
+developer_forum,THREAD5026,HealthKit Running returning nil on watchOS,HKQuantityTypeHeight,HealthKit,2021-09-01,neutral,True,69
+developer_forum,THREAD5026,HealthKit Running returning nil on watchOS,HKWorkoutTypeSwimming,HealthKit,2021-09-01,neutral,True,69
+developer_forum,THREAD5026,HealthKit Running returning nil on watchOS,HKQuantityTypeCyclingSpeed,HealthKit,2021-09-01,neutral,True,69
+developer_forum,THREAD5026,HealthKit Running returning nil on watchOS,HKQuantityTypeCyclingCadence,HealthKit,2021-09-01,neutral,True,69
+developer_forum,THREAD5026,HealthKit Running returning nil on watchOS,HKQuantityTypeCyclingFTP,HealthKit,2021-09-01,neutral,True,69
+developer_forum,THREAD5027,Performance issues querying DietaryEnergyConsumed over large date ranges,HKQuantityTypeDietaryEnergyConsumed,iOS,2023-07-07,neutral,True,48
+developer_forum,THREAD5027,Performance issues querying DietaryEnergyConsumed over large date ranges,HKQuantityTypeCyclingCadence,iOS,2023-07-07,neutral,True,48
+developer_forum,THREAD5027,Performance issues querying DietaryEnergyConsumed over large date ranges,HKQuantityTypeCyclingFTP,iOS,2023-07-07,neutral,True,48
+developer_forum,THREAD5028,HealthKit Running returning nil on watchOS,HKWorkoutTypeRunning,HealthKit,2022-06-01,neutral,True,28
+developer_forum,THREAD5028,HealthKit Running returning nil on watchOS,HKQuantityTypeCyclingCadence,HealthKit,2022-06-01,neutral,True,28
+developer_forum,THREAD5029,Authorization issue with Height,HKQuantityTypeHeight,HealthKit,2022-10-20,neutral,False,24
+developer_forum,THREAD5030,Authorization issue with HIIT,HKWorkoutTypeHIIT,Fitness,2022-07-28,neutral,False,57
+developer_forum,THREAD5031,How to read BodyMassIndex from HealthKit?,HKQuantityTypeBodyMassIndex,SwiftUI,2022-03-14,neutral,True,73
+developer_forum,THREAD5031,How to read BodyMassIndex from HealthKit?,HKQuantityTypeCyclingCadence,SwiftUI,2022-03-14,neutral,True,73
+developer_forum,THREAD5031,How to read BodyMassIndex from HealthKit?,HKQuantityTypeCyclingFTP,SwiftUI,2022-03-14,neutral,True,73
+developer_forum,THREAD5032,How to read BodyMassIndex from HealthKit?,HKQuantityTypeBodyMassIndex,Fitness,2024-07-15,neutral,True,54
+developer_forum,THREAD5032,How to read BodyMassIndex from HealthKit?,HKQuantityTypeHeight,Fitness,2024-07-15,neutral,True,54
+developer_forum,THREAD5032,How to read BodyMassIndex from HealthKit?,HKQuantityTypeDietaryWater,Fitness,2024-07-15,neutral,True,54
+developer_forum,THREAD5032,How to read BodyMassIndex from HealthKit?,HKQuantityTypeCyclingSpeed,Fitness,2024-07-15,neutral,True,54
+developer_forum,THREAD5032,How to read BodyMassIndex from HealthKit?,HKQuantityTypeCyclingCadence,Fitness,2024-07-15,neutral,True,54
+developer_forum,THREAD5033,HeartRate not syncing between devices,HKQuantityTypeHeartRate,SwiftUI,2023-07-11,neutral,False,28
+developer_forum,THREAD5033,HeartRate not syncing between devices,HKQuantityTypeBloodPressureSystolic,SwiftUI,2023-07-11,neutral,False,28
+developer_forum,THREAD5033,HeartRate not syncing between devices,HKCategoryTypeSleepAnalysis,SwiftUI,2023-07-11,neutral,False,28
+developer_forum,THREAD5033,HeartRate not syncing between devices,HKWorkoutTypeRunning,SwiftUI,2023-07-11,neutral,False,28
+developer_forum,THREAD5034,Best practices for writing HIIT samples,HKWorkoutTypeHIIT,HealthKit,2023-08-05,positive,False,82
+developer_forum,THREAD5034,Best practices for writing HIIT samples,HKQuantityTypeRespiratoryRate,HealthKit,2023-08-05,positive,False,82
+developer_forum,THREAD5035,SwiftUI + HealthKit: displaying AppleStandTime in charts,HKQuantityTypeAppleStandTime,Fitness,2021-08-20,neutral,True,75
+developer_forum,THREAD5035,SwiftUI + HealthKit: displaying AppleStandTime in charts,HKQuantityTypeBloodPressureSystolic,Fitness,2021-08-20,neutral,True,75
+developer_forum,THREAD5035,SwiftUI + HealthKit: displaying AppleStandTime in charts,HKQuantityTypeActiveEnergyBurned,Fitness,2021-08-20,neutral,True,75
+developer_forum,THREAD5035,SwiftUI + HealthKit: displaying AppleStandTime in charts,HKQuantityTypeVO2Max,Fitness,2021-08-20,neutral,True,75
+developer_forum,THREAD5035,SwiftUI + HealthKit: displaying AppleStandTime in charts,HKQuantityTypeCyclingPower,Fitness,2021-08-20,neutral,True,75
+developer_forum,THREAD5036,Authorization issue with RestingHeartRate,HKQuantityTypeRestingHeartRate,watchOS,2025-07-28,neutral,True,77
+developer_forum,THREAD5036,Authorization issue with RestingHeartRate,HKQuantityTypeBodyMass,watchOS,2025-07-28,neutral,True,77
+developer_forum,THREAD5036,Authorization issue with RestingHeartRate,HKQuantityTypeCyclingFTP,watchOS,2025-07-28,neutral,True,77
+developer_forum,THREAD5037,DietaryEnergyConsumed not syncing between devices,HKQuantityTypeDietaryEnergyConsumed,SwiftUI,2023-06-07,neutral,False,60
+developer_forum,THREAD5037,DietaryEnergyConsumed not syncing between devices,HKQuantityTypeBodyMassIndex,SwiftUI,2023-06-07,neutral,False,60
+developer_forum,THREAD5037,DietaryEnergyConsumed not syncing between devices,HKQuantityTypeVO2Max,SwiftUI,2023-06-07,neutral,False,60
+developer_forum,THREAD5037,DietaryEnergyConsumed not syncing between devices,HKQuantityTypeOxygenSaturation,SwiftUI,2023-06-07,neutral,False,60
+developer_forum,THREAD5038,BloodPressureSystolic not syncing between devices,HKQuantityTypeBloodPressureSystolic,watchOS,2024-07-08,neutral,True,37
+developer_forum,THREAD5038,BloodPressureSystolic not syncing between devices,HKQuantityTypeOxygenSaturation,watchOS,2024-07-08,neutral,True,37
+developer_forum,THREAD5038,BloodPressureSystolic not syncing between devices,HKQuantityTypeCyclingCadence,watchOS,2024-07-08,neutral,True,37
+developer_forum,THREAD5038,BloodPressureSystolic not syncing between devices,HKQuantityTypeCyclingFTP,watchOS,2024-07-08,neutral,True,37
+developer_forum,THREAD5039,WWDC23: new cycling data types — anyone using OxygenSaturation?,HKQuantityTypeOxygenSaturation,watchOS,2022-11-10,neutral,False,45
+developer_forum,THREAD5039,WWDC23: new cycling data types — anyone using OxygenSaturation?,HKQuantityTypeBodyMassIndex,watchOS,2022-11-10,neutral,False,45
+developer_forum,THREAD5040,How to read Swimming from HealthKit?,HKWorkoutTypeSwimming,HealthKit,2024-05-09,neutral,False,85
+developer_forum,THREAD5040,How to read Swimming from HealthKit?,HKQuantityTypeVO2Max,HealthKit,2024-05-09,neutral,False,85
+developer_forum,THREAD5041,Authorization issue with BloodGlucose,HKQuantityTypeBloodGlucose,Fitness,2024-04-01,neutral,True,81
+developer_forum,THREAD5041,Authorization issue with BloodGlucose,HKQuantityTypeCyclingSpeed,Fitness,2024-04-01,neutral,True,81
+developer_forum,THREAD5041,Authorization issue with BloodGlucose,HKQuantityTypeCyclingCadence,Fitness,2024-04-01,neutral,True,81
+developer_forum,THREAD5041,Authorization issue with BloodGlucose,HKQuantityTypeCyclingFTP,Fitness,2024-04-01,neutral,True,81
+developer_forum,THREAD5042,Running not syncing between devices,HKWorkoutTypeRunning,HealthKit,2021-07-06,neutral,True,22
+developer_forum,THREAD5042,Running not syncing between devices,HKQuantityTypeRestingHeartRate,HealthKit,2021-07-06,neutral,True,22
+developer_forum,THREAD5042,Running not syncing between devices,HKQuantityTypeStepCount,HealthKit,2021-07-06,neutral,True,22
+developer_forum,THREAD5042,Running not syncing between devices,HKQuantityTypeVO2Max,HealthKit,2021-07-06,neutral,True,22
+developer_forum,THREAD5042,Running not syncing between devices,HKQuantityTypeCyclingPower,HealthKit,2021-07-06,neutral,True,22
+developer_forum,THREAD5043,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeWalkingHeartRateAverage,iOS,2025-11-15,neutral,True,51
+developer_forum,THREAD5043,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeCyclingSpeed,iOS,2025-11-15,neutral,True,51
+developer_forum,THREAD5043,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeCyclingPower,iOS,2025-11-15,neutral,True,51
+developer_forum,THREAD5044,How to read Cycling from HealthKit?,HKWorkoutTypeCycling,HealthKit,2021-12-09,neutral,True,60
+developer_forum,THREAD5044,How to read Cycling from HealthKit?,HKQuantityTypeBodyMassIndex,HealthKit,2021-12-09,neutral,True,60
+developer_forum,THREAD5044,How to read Cycling from HealthKit?,HKQuantityTypeCyclingCadence,HealthKit,2021-12-09,neutral,True,60
+developer_forum,THREAD5045,SwiftUI + HealthKit: displaying Cycling in charts,HKWorkoutTypeCycling,iOS,2021-12-13,neutral,True,72
+developer_forum,THREAD5045,SwiftUI + HealthKit: displaying Cycling in charts,HKQuantityTypeCyclingSpeed,iOS,2021-12-13,neutral,True,72
+developer_forum,THREAD5046,Best practices for writing HeartRate samples,HKQuantityTypeHeartRate,HealthKit,2023-03-07,positive,False,50
+developer_forum,THREAD5046,Best practices for writing HeartRate samples,HKQuantityTypeDietaryEnergyConsumed,HealthKit,2023-03-07,positive,False,50
+developer_forum,THREAD5046,Best practices for writing HeartRate samples,HKQuantityTypeActiveEnergyBurned,HealthKit,2023-03-07,positive,False,50
+developer_forum,THREAD5047,Performance issues querying FlightsClimbed over large date ranges,HKQuantityTypeFlightsClimbed,HealthKit,2025-08-26,neutral,False,44
+developer_forum,THREAD5047,Performance issues querying FlightsClimbed over large date ranges,HKQuantityTypeDistanceCycling,HealthKit,2025-08-26,neutral,False,44
+developer_forum,THREAD5047,Performance issues querying FlightsClimbed over large date ranges,HKQuantityTypeBodyMassIndex,HealthKit,2025-08-26,neutral,False,44
+developer_forum,THREAD5048,SwiftUI + HealthKit: displaying BloodGlucose in charts,HKQuantityTypeBloodGlucose,iOS,2023-08-22,neutral,True,57
+developer_forum,THREAD5048,SwiftUI + HealthKit: displaying BloodGlucose in charts,HKQuantityTypeCyclingSpeed,iOS,2023-08-22,neutral,True,57
+developer_forum,THREAD5048,SwiftUI + HealthKit: displaying BloodGlucose in charts,HKQuantityTypeCyclingPower,iOS,2023-08-22,neutral,True,57
+developer_forum,THREAD5049,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeBloodPressureSystolic,HealthKit,2025-09-29,neutral,False,9
+developer_forum,THREAD5049,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeVO2Max,HealthKit,2025-09-29,neutral,False,9
+developer_forum,THREAD5050,HealthKit BasalEnergyBurned returning nil on watchOS,HKQuantityTypeBasalEnergyBurned,HealthKit,2021-06-11,neutral,True,34
+developer_forum,THREAD5050,HealthKit BasalEnergyBurned returning nil on watchOS,HKQuantityTypeBloodPressureDiastolic,HealthKit,2021-06-11,neutral,True,34
+developer_forum,THREAD5050,HealthKit BasalEnergyBurned returning nil on watchOS,HKWorkoutTypeCycling,HealthKit,2021-06-11,neutral,True,34
+developer_forum,THREAD5050,HealthKit BasalEnergyBurned returning nil on watchOS,HKQuantityTypeCyclingPower,HealthKit,2021-06-11,neutral,True,34
+developer_forum,THREAD5051,HealthKit ActiveEnergyBurned returning nil on watchOS,HKQuantityTypeActiveEnergyBurned,iOS,2023-05-26,neutral,True,41
+developer_forum,THREAD5051,HealthKit ActiveEnergyBurned returning nil on watchOS,HKQuantityTypeFlightsClimbed,iOS,2023-05-26,neutral,True,41
+developer_forum,THREAD5051,HealthKit ActiveEnergyBurned returning nil on watchOS,HKQuantityTypeCyclingFTP,iOS,2023-05-26,neutral,True,41
+developer_forum,THREAD5052,Authorization issue with Height,HKQuantityTypeHeight,watchOS,2024-08-15,neutral,False,21
+developer_forum,THREAD5053,HealthKit Height returning nil on watchOS,HKQuantityTypeHeight,Fitness,2023-06-10,neutral,True,63
+developer_forum,THREAD5053,HealthKit Height returning nil on watchOS,HKQuantityTypeBodyFatPercentage,Fitness,2023-06-10,neutral,True,63
+developer_forum,THREAD5053,HealthKit Height returning nil on watchOS,HKQuantityTypeRestingHeartRate,Fitness,2023-06-10,neutral,True,63
+developer_forum,THREAD5053,HealthKit Height returning nil on watchOS,HKQuantityTypeCyclingSpeed,Fitness,2023-06-10,neutral,True,63
+developer_forum,THREAD5053,HealthKit Height returning nil on watchOS,HKQuantityTypeCyclingPower,Fitness,2023-06-10,neutral,True,63
+developer_forum,THREAD5054,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeRespiratoryRate,Fitness,2023-04-06,neutral,True,83
+developer_forum,THREAD5054,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeDistanceWalkingRunning,Fitness,2023-04-06,neutral,True,83
+developer_forum,THREAD5054,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeCyclingSpeed,Fitness,2023-04-06,neutral,True,83
+developer_forum,THREAD5054,Performance issues querying RespiratoryRate over large date ranges,HKQuantityTypeCyclingPower,Fitness,2023-04-06,neutral,True,83
+developer_forum,THREAD5055,Performance issues querying Height over large date ranges,HKQuantityTypeHeight,SwiftUI,2023-03-16,neutral,True,31
+developer_forum,THREAD5055,Performance issues querying Height over large date ranges,HKQuantityTypeOxygenSaturation,SwiftUI,2023-03-16,neutral,True,31
+developer_forum,THREAD5055,Performance issues querying Height over large date ranges,HKQuantityTypeCyclingFTP,SwiftUI,2023-03-16,neutral,True,31
+developer_forum,THREAD5056,Best practices for writing BodyFatPercentage samples,HKQuantityTypeBodyFatPercentage,watchOS,2025-03-28,positive,True,59
+developer_forum,THREAD5056,Best practices for writing BodyFatPercentage samples,HKQuantityTypeAppleExerciseTime,watchOS,2025-03-28,positive,True,59
+developer_forum,THREAD5056,Best practices for writing BodyFatPercentage samples,HKWorkoutTypeHIIT,watchOS,2025-03-28,positive,True,59
+developer_forum,THREAD5056,Best practices for writing BodyFatPercentage samples,HKQuantityTypeBloodPressureDiastolic,watchOS,2025-03-28,positive,True,59
+developer_forum,THREAD5056,Best practices for writing BodyFatPercentage samples,HKQuantityTypeCyclingCadence,watchOS,2025-03-28,positive,True,59
+developer_forum,THREAD5057,Best practices for writing HIIT samples,HKWorkoutTypeHIIT,iOS,2024-12-19,positive,True,19
+developer_forum,THREAD5057,Best practices for writing HIIT samples,HKQuantityTypeHeight,iOS,2024-12-19,positive,True,19
+developer_forum,THREAD5057,Best practices for writing HIIT samples,HKQuantityTypeAppleExerciseTime,iOS,2024-12-19,positive,True,19
+developer_forum,THREAD5057,Best practices for writing HIIT samples,HKWorkoutTypeCycling,iOS,2024-12-19,positive,True,19
+developer_forum,THREAD5057,Best practices for writing HIIT samples,HKQuantityTypeCyclingSpeed,iOS,2024-12-19,positive,True,19
+developer_forum,THREAD5058,Performance issues querying ActiveEnergyBurned over large date ranges,HKQuantityTypeActiveEnergyBurned,Fitness,2024-06-18,neutral,False,68
+developer_forum,THREAD5058,Performance issues querying ActiveEnergyBurned over large date ranges,HKQuantityTypeRespiratoryRate,Fitness,2024-06-18,neutral,False,68
+developer_forum,THREAD5058,Performance issues querying ActiveEnergyBurned over large date ranges,HKQuantityTypeDistanceSwimming,Fitness,2024-06-18,neutral,False,68
+developer_forum,THREAD5058,Performance issues querying ActiveEnergyBurned over large date ranges,HKQuantityTypeRestingHeartRate,Fitness,2024-06-18,neutral,False,68
+developer_forum,THREAD5059,How to read DistanceWalkingRunning from HealthKit?,HKQuantityTypeDistanceWalkingRunning,HealthKit,2024-07-28,neutral,False,55
+developer_forum,THREAD5060,SwiftUI + HealthKit: displaying DistanceWalkingRunning in charts,HKQuantityTypeDistanceWalkingRunning,Fitness,2022-08-27,neutral,False,75
+developer_forum,THREAD5061,Best practices for writing BloodPressureSystolic samples,HKQuantityTypeBloodPressureSystolic,Fitness,2023-05-15,positive,True,26
+developer_forum,THREAD5061,Best practices for writing BloodPressureSystolic samples,HKQuantityTypeStepCount,Fitness,2023-05-15,positive,True,26
+developer_forum,THREAD5061,Best practices for writing BloodPressureSystolic samples,HKQuantityTypeCyclingFTP,Fitness,2023-05-15,positive,True,26
+developer_forum,THREAD5062,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeBloodPressureSystolic,watchOS,2021-07-17,neutral,True,21
+developer_forum,THREAD5062,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeRestingHeartRate,watchOS,2021-07-17,neutral,True,21
+developer_forum,THREAD5062,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeDistanceWalkingRunning,watchOS,2021-07-17,neutral,True,21
+developer_forum,THREAD5062,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeRespiratoryRate,watchOS,2021-07-17,neutral,True,21
+developer_forum,THREAD5062,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeCyclingCadence,watchOS,2021-07-17,neutral,True,21
+developer_forum,THREAD5062,HealthKit BloodPressureSystolic returning nil on watchOS,HKQuantityTypeCyclingFTP,watchOS,2021-07-17,neutral,True,21
+developer_forum,THREAD5063,Best practices for writing VO2Max samples,HKQuantityTypeVO2Max,watchOS,2022-06-17,positive,False,78
+developer_forum,THREAD5063,Best practices for writing VO2Max samples,HKQuantityTypeFlightsClimbed,watchOS,2022-06-17,positive,False,78
+developer_forum,THREAD5064,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeDistanceCycling,watchOS,2024-08-26,neutral,True,41
+developer_forum,THREAD5064,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeBloodGlucose,watchOS,2024-08-26,neutral,True,41
+developer_forum,THREAD5064,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeBloodPressureDiastolic,watchOS,2024-08-26,neutral,True,41
+developer_forum,THREAD5064,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeStepCount,watchOS,2024-08-26,neutral,True,41
+developer_forum,THREAD5064,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeCyclingPower,watchOS,2024-08-26,neutral,True,41
+developer_forum,THREAD5065,Performance issues querying DistanceWalkingRunning over large date ranges,HKQuantityTypeDistanceWalkingRunning,Fitness,2024-09-15,neutral,False,58
+developer_forum,THREAD5065,Performance issues querying DistanceWalkingRunning over large date ranges,HKQuantityTypeBodyFatPercentage,Fitness,2024-09-15,neutral,False,58
+developer_forum,THREAD5065,Performance issues querying DistanceWalkingRunning over large date ranges,HKWorkoutTypeRunning,Fitness,2024-09-15,neutral,False,58
+developer_forum,THREAD5065,Performance issues querying DistanceWalkingRunning over large date ranges,HKQuantityTypeAppleStandTime,Fitness,2024-09-15,neutral,False,58
+developer_forum,THREAD5066,Best practices for writing AppleExerciseTime samples,HKQuantityTypeAppleExerciseTime,SwiftUI,2023-03-04,positive,True,23
+developer_forum,THREAD5066,Best practices for writing AppleExerciseTime samples,HKWorkoutTypeRunning,SwiftUI,2023-03-04,positive,True,23
+developer_forum,THREAD5066,Best practices for writing AppleExerciseTime samples,HKQuantityTypeCyclingFTP,SwiftUI,2023-03-04,positive,True,23
+developer_forum,THREAD5067,Background delivery for WalkingHeartRateAverage not working,HKQuantityTypeWalkingHeartRateAverage,watchOS,2025-04-21,neutral,True,36
+developer_forum,THREAD5067,Background delivery for WalkingHeartRateAverage not working,HKQuantityTypeBloodPressureDiastolic,watchOS,2025-04-21,neutral,True,36
+developer_forum,THREAD5067,Background delivery for WalkingHeartRateAverage not working,HKQuantityTypeCyclingPower,watchOS,2025-04-21,neutral,True,36
+developer_forum,THREAD5067,Background delivery for WalkingHeartRateAverage not working,HKQuantityTypeCyclingFTP,watchOS,2025-04-21,neutral,True,36
+developer_forum,THREAD5068,Best practices for writing OxygenSaturation samples,HKQuantityTypeOxygenSaturation,iOS,2022-07-05,positive,True,63
+developer_forum,THREAD5068,Best practices for writing OxygenSaturation samples,HKQuantityTypeAppleExerciseTime,iOS,2022-07-05,positive,True,63
+developer_forum,THREAD5068,Best practices for writing OxygenSaturation samples,HKQuantityTypeCyclingPower,iOS,2022-07-05,positive,True,63
+developer_forum,THREAD5068,Best practices for writing OxygenSaturation samples,HKQuantityTypeCyclingFTP,iOS,2022-07-05,positive,True,63
+developer_forum,THREAD5069,BloodGlucose not syncing between devices,HKQuantityTypeBloodGlucose,iOS,2021-08-06,neutral,True,21
+developer_forum,THREAD5069,BloodGlucose not syncing between devices,HKWorkoutTypeCycling,iOS,2021-08-06,neutral,True,21
+developer_forum,THREAD5069,BloodGlucose not syncing between devices,HKQuantityTypeAppleExerciseTime,iOS,2021-08-06,neutral,True,21
+developer_forum,THREAD5069,BloodGlucose not syncing between devices,HKQuantityTypeRespiratoryRate,iOS,2021-08-06,neutral,True,21
+developer_forum,THREAD5069,BloodGlucose not syncing between devices,HKQuantityTypeCyclingPower,iOS,2021-08-06,neutral,True,21
+developer_forum,THREAD5069,BloodGlucose not syncing between devices,HKQuantityTypeCyclingCadence,iOS,2021-08-06,neutral,True,21
+developer_forum,THREAD5070,How to read VO2Max from HealthKit?,HKQuantityTypeVO2Max,HealthKit,2025-09-04,neutral,True,54
+developer_forum,THREAD5070,How to read VO2Max from HealthKit?,HKQuantityTypeWalkingHeartRateAverage,HealthKit,2025-09-04,neutral,True,54
+developer_forum,THREAD5070,How to read VO2Max from HealthKit?,HKQuantityTypeDistanceWalkingRunning,HealthKit,2025-09-04,neutral,True,54
+developer_forum,THREAD5070,How to read VO2Max from HealthKit?,HKQuantityTypeDistanceCycling,HealthKit,2025-09-04,neutral,True,54
+developer_forum,THREAD5070,How to read VO2Max from HealthKit?,HKQuantityTypeCyclingSpeed,HealthKit,2025-09-04,neutral,True,54
+developer_forum,THREAD5071,Unit conversion problems with Height,HKQuantityTypeHeight,SwiftUI,2022-01-27,negative,False,75
+developer_forum,THREAD5071,Unit conversion problems with Height,HKQuantityTypeAppleStandTime,SwiftUI,2022-01-27,negative,False,75
+developer_forum,THREAD5072,FlightsClimbed not syncing between devices,HKQuantityTypeFlightsClimbed,SwiftUI,2024-10-05,neutral,True,37
+developer_forum,THREAD5072,FlightsClimbed not syncing between devices,HKQuantityTypeDistanceSwimming,SwiftUI,2024-10-05,neutral,True,37
+developer_forum,THREAD5072,FlightsClimbed not syncing between devices,HKQuantityTypeBasalEnergyBurned,SwiftUI,2024-10-05,neutral,True,37
+developer_forum,THREAD5072,FlightsClimbed not syncing between devices,HKWorkoutTypeHIIT,SwiftUI,2024-10-05,neutral,True,37
+developer_forum,THREAD5072,FlightsClimbed not syncing between devices,HKQuantityTypeCyclingSpeed,SwiftUI,2024-10-05,neutral,True,37
+developer_forum,THREAD5072,FlightsClimbed not syncing between devices,HKQuantityTypeCyclingPower,SwiftUI,2024-10-05,neutral,True,37
+developer_forum,THREAD5072,FlightsClimbed not syncing between devices,HKQuantityTypeCyclingCadence,SwiftUI,2024-10-05,neutral,True,37
+developer_forum,THREAD5073,How to read AppleStandTime from HealthKit?,HKQuantityTypeAppleStandTime,watchOS,2022-12-20,neutral,True,41
+developer_forum,THREAD5073,How to read AppleStandTime from HealthKit?,HKQuantityTypeWalkingHeartRateAverage,watchOS,2022-12-20,neutral,True,41
+developer_forum,THREAD5073,How to read AppleStandTime from HealthKit?,HKQuantityTypeDietaryWater,watchOS,2022-12-20,neutral,True,41
+developer_forum,THREAD5073,How to read AppleStandTime from HealthKit?,HKQuantityTypeCyclingPower,watchOS,2022-12-20,neutral,True,41
+developer_forum,THREAD5074,HealthKit RestingHeartRate returning nil on watchOS,HKQuantityTypeRestingHeartRate,iOS,2023-09-04,neutral,False,47
+developer_forum,THREAD5074,HealthKit RestingHeartRate returning nil on watchOS,HKQuantityTypeBasalEnergyBurned,iOS,2023-09-04,neutral,False,47
+developer_forum,THREAD5074,HealthKit RestingHeartRate returning nil on watchOS,HKQuantityTypeDistanceCycling,iOS,2023-09-04,neutral,False,47
+developer_forum,THREAD5074,HealthKit RestingHeartRate returning nil on watchOS,HKCategoryTypeSleepAnalysis,iOS,2023-09-04,neutral,False,47
+developer_forum,THREAD5075,WWDC23: new cycling data types — anyone using OxygenSaturation?,HKQuantityTypeOxygenSaturation,watchOS,2021-10-08,neutral,False,54
+developer_forum,THREAD5075,WWDC23: new cycling data types — anyone using OxygenSaturation?,HKQuantityTypeDistanceCycling,watchOS,2021-10-08,neutral,False,54
+developer_forum,THREAD5075,WWDC23: new cycling data types — anyone using OxygenSaturation?,HKQuantityTypeStepCount,watchOS,2021-10-08,neutral,False,54
+developer_forum,THREAD5075,WWDC23: new cycling data types — anyone using OxygenSaturation?,HKQuantityTypeAppleStandTime,watchOS,2021-10-08,neutral,False,54
+developer_forum,THREAD5076,WWDC23: new cycling data types — anyone using BodyFatPercentage?,HKQuantityTypeBodyFatPercentage,HealthKit,2025-03-29,neutral,False,58
+developer_forum,THREAD5076,WWDC23: new cycling data types — anyone using BodyFatPercentage?,HKQuantityTypeOxygenSaturation,HealthKit,2025-03-29,neutral,False,58
+developer_forum,THREAD5076,WWDC23: new cycling data types — anyone using BodyFatPercentage?,HKQuantityTypeAppleExerciseTime,HealthKit,2025-03-29,neutral,False,58
+developer_forum,THREAD5076,WWDC23: new cycling data types — anyone using BodyFatPercentage?,HKQuantityTypeHeight,HealthKit,2025-03-29,neutral,False,58
+developer_forum,THREAD5077,Authorization issue with DietaryEnergyConsumed,HKQuantityTypeDietaryEnergyConsumed,HealthKit,2025-04-11,neutral,True,35
+developer_forum,THREAD5077,Authorization issue with DietaryEnergyConsumed,HKQuantityTypeCyclingCadence,HealthKit,2025-04-11,neutral,True,35
+developer_forum,THREAD5078,Authorization issue with BodyFatPercentage,HKQuantityTypeBodyFatPercentage,HealthKit,2023-10-28,neutral,True,61
+developer_forum,THREAD5078,Authorization issue with BodyFatPercentage,HKQuantityTypeActiveEnergyBurned,HealthKit,2023-10-28,neutral,True,61
+developer_forum,THREAD5078,Authorization issue with BodyFatPercentage,HKQuantityTypeBloodPressureSystolic,HealthKit,2023-10-28,neutral,True,61
+developer_forum,THREAD5078,Authorization issue with BodyFatPercentage,HKQuantityTypeCyclingCadence,HealthKit,2023-10-28,neutral,True,61
+developer_forum,THREAD5079,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeDistanceCycling,HealthKit,2023-10-13,neutral,True,49
+developer_forum,THREAD5079,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeBodyMassIndex,HealthKit,2023-10-13,neutral,True,49
+developer_forum,THREAD5079,HealthKit DistanceCycling returning nil on watchOS,HKQuantityTypeCyclingCadence,HealthKit,2023-10-13,neutral,True,49
+developer_forum,THREAD5080,Best practices for writing DistanceWalkingRunning samples,HKQuantityTypeDistanceWalkingRunning,Fitness,2025-01-04,positive,True,1
+developer_forum,THREAD5080,Best practices for writing DistanceWalkingRunning samples,HKQuantityTypeCyclingCadence,Fitness,2025-01-04,positive,True,1
+developer_forum,THREAD5081,Unit conversion problems with RespiratoryRate,HKQuantityTypeRespiratoryRate,Fitness,2022-08-19,negative,True,15
+developer_forum,THREAD5081,Unit conversion problems with RespiratoryRate,HKQuantityTypeBloodPressureSystolic,Fitness,2022-08-19,negative,True,15
+developer_forum,THREAD5081,Unit conversion problems with RespiratoryRate,HKQuantityTypeCyclingCadence,Fitness,2022-08-19,negative,True,15
+developer_forum,THREAD5082,SwiftUI + HealthKit: displaying BloodPressureSystolic in charts,HKQuantityTypeBloodPressureSystolic,SwiftUI,2025-06-16,neutral,True,3
+developer_forum,THREAD5082,SwiftUI + HealthKit: displaying BloodPressureSystolic in charts,HKQuantityTypeBloodGlucose,SwiftUI,2025-06-16,neutral,True,3
+developer_forum,THREAD5082,SwiftUI + HealthKit: displaying BloodPressureSystolic in charts,HKQuantityTypeOxygenSaturation,SwiftUI,2025-06-16,neutral,True,3
+developer_forum,THREAD5082,SwiftUI + HealthKit: displaying BloodPressureSystolic in charts,HKWorkoutTypeHIIT,SwiftUI,2025-06-16,neutral,True,3
+developer_forum,THREAD5082,SwiftUI + HealthKit: displaying BloodPressureSystolic in charts,HKQuantityTypeCyclingSpeed,SwiftUI,2025-06-16,neutral,True,3
+developer_forum,THREAD5082,SwiftUI + HealthKit: displaying BloodPressureSystolic in charts,HKQuantityTypeCyclingCadence,SwiftUI,2025-06-16,neutral,True,3
+developer_forum,THREAD5083,Authorization issue with WalkingHeartRateAverage,HKQuantityTypeWalkingHeartRateAverage,Fitness,2024-03-10,neutral,True,81
+developer_forum,THREAD5083,Authorization issue with WalkingHeartRateAverage,HKQuantityTypeDistanceSwimming,Fitness,2024-03-10,neutral,True,81
+developer_forum,THREAD5083,Authorization issue with WalkingHeartRateAverage,HKQuantityTypeCyclingFTP,Fitness,2024-03-10,neutral,True,81
+developer_forum,THREAD5084,Performance issues querying WalkingHeartRateAverage over large date ranges,HKQuantityTypeWalkingHeartRateAverage,iOS,2024-08-08,neutral,True,22
+developer_forum,THREAD5084,Performance issues querying WalkingHeartRateAverage over large date ranges,HKQuantityTypeCyclingPower,iOS,2024-08-08,neutral,True,22
+developer_forum,THREAD5085,Performance issues querying StepCount over large date ranges,HKQuantityTypeStepCount,iOS,2024-04-03,neutral,True,54
+developer_forum,THREAD5085,Performance issues querying StepCount over large date ranges,HKQuantityTypeCyclingPower,iOS,2024-04-03,neutral,True,54
+developer_forum,THREAD5085,Performance issues querying StepCount over large date ranges,HKQuantityTypeCyclingCadence,iOS,2024-04-03,neutral,True,54
+developer_forum,THREAD5086,Background delivery for SleepAnalysis not working,HKCategoryTypeSleepAnalysis,HealthKit,2022-07-22,neutral,False,75
+developer_forum,THREAD5087,HealthKit Cycling returning nil on watchOS,HKWorkoutTypeCycling,watchOS,2023-12-16,neutral,True,84
+developer_forum,THREAD5087,HealthKit Cycling returning nil on watchOS,HKQuantityTypeBloodGlucose,watchOS,2023-12-16,neutral,True,84
+developer_forum,THREAD5087,HealthKit Cycling returning nil on watchOS,HKWorkoutTypeSwimming,watchOS,2023-12-16,neutral,True,84
+developer_forum,THREAD5087,HealthKit Cycling returning nil on watchOS,HKQuantityTypeCyclingPower,watchOS,2023-12-16,neutral,True,84
+developer_forum,THREAD5087,HealthKit Cycling returning nil on watchOS,HKQuantityTypeCyclingCadence,watchOS,2023-12-16,neutral,True,84
+developer_forum,THREAD5088,Background delivery for StepCount not working,HKQuantityTypeStepCount,HealthKit,2024-04-25,neutral,True,34
+developer_forum,THREAD5088,Background delivery for StepCount not working,HKQuantityTypeCyclingCadence,HealthKit,2024-04-25,neutral,True,34
+developer_forum,THREAD5089,SwiftUI + HealthKit: displaying OxygenSaturation in charts,HKQuantityTypeOxygenSaturation,HealthKit,2024-12-07,neutral,True,46
+developer_forum,THREAD5089,SwiftUI + HealthKit: displaying OxygenSaturation in charts,HKQuantityTypeCyclingCadence,HealthKit,2024-12-07,neutral,True,46
+developer_forum,THREAD5090,HealthKit AppleStandTime returning nil on watchOS,HKQuantityTypeAppleStandTime,watchOS,2022-09-11,neutral,True,1
+developer_forum,THREAD5090,HealthKit AppleStandTime returning nil on watchOS,HKQuantityTypeDistanceCycling,watchOS,2022-09-11,neutral,True,1
+developer_forum,THREAD5090,HealthKit AppleStandTime returning nil on watchOS,HKQuantityTypeFlightsClimbed,watchOS,2022-09-11,neutral,True,1
+developer_forum,THREAD5090,HealthKit AppleStandTime returning nil on watchOS,HKQuantityTypeBloodPressureSystolic,watchOS,2022-09-11,neutral,True,1
+developer_forum,THREAD5090,HealthKit AppleStandTime returning nil on watchOS,HKQuantityTypeCyclingSpeed,watchOS,2022-09-11,neutral,True,1
+developer_forum,THREAD5091,How to read RestingHeartRate from HealthKit?,HKQuantityTypeRestingHeartRate,SwiftUI,2024-07-07,neutral,True,53
+developer_forum,THREAD5091,How to read RestingHeartRate from HealthKit?,HKQuantityTypeCyclingCadence,SwiftUI,2024-07-07,neutral,True,53
+developer_forum,THREAD5092,Background delivery for AppleExerciseTime not working,HKQuantityTypeAppleExerciseTime,SwiftUI,2021-09-03,neutral,True,36
+developer_forum,THREAD5092,Background delivery for AppleExerciseTime not working,HKQuantityTypeActiveEnergyBurned,SwiftUI,2021-09-03,neutral,True,36
+developer_forum,THREAD5092,Background delivery for AppleExerciseTime not working,HKQuantityTypeDistanceCycling,SwiftUI,2021-09-03,neutral,True,36
+developer_forum,THREAD5092,Background delivery for AppleExerciseTime not working,HKQuantityTypeCyclingFTP,SwiftUI,2021-09-03,neutral,True,36
+developer_forum,THREAD5093,SwiftUI + HealthKit: displaying ActiveEnergyBurned in charts,HKQuantityTypeActiveEnergyBurned,watchOS,2022-10-10,neutral,True,63
+developer_forum,THREAD5093,SwiftUI + HealthKit: displaying ActiveEnergyBurned in charts,HKQuantityTypeVO2Max,watchOS,2022-10-10,neutral,True,63
+developer_forum,THREAD5093,SwiftUI + HealthKit: displaying ActiveEnergyBurned in charts,HKQuantityTypeRespiratoryRate,watchOS,2022-10-10,neutral,True,63
+developer_forum,THREAD5093,SwiftUI + HealthKit: displaying ActiveEnergyBurned in charts,HKQuantityTypeCyclingSpeed,watchOS,2022-10-10,neutral,True,63
+developer_forum,THREAD5093,SwiftUI + HealthKit: displaying ActiveEnergyBurned in charts,HKQuantityTypeCyclingPower,watchOS,2022-10-10,neutral,True,63
+developer_forum,THREAD5094,How to read BasalEnergyBurned from HealthKit?,HKQuantityTypeBasalEnergyBurned,HealthKit,2023-04-18,neutral,True,39
+developer_forum,THREAD5094,How to read BasalEnergyBurned from HealthKit?,HKQuantityTypeStepCount,HealthKit,2023-04-18,neutral,True,39
+developer_forum,THREAD5094,How to read BasalEnergyBurned from HealthKit?,HKQuantityTypeCyclingPower,HealthKit,2023-04-18,neutral,True,39
+developer_forum,THREAD5095,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeWalkingHeartRateAverage,iOS,2021-12-08,neutral,True,66
+developer_forum,THREAD5095,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeBodyMassIndex,iOS,2021-12-08,neutral,True,66
+developer_forum,THREAD5095,WalkingHeartRateAverage not syncing between devices,HKQuantityTypeCyclingFTP,iOS,2021-12-08,neutral,True,66
+developer_forum,THREAD5096,SwiftUI + HealthKit: displaying RespiratoryRate in charts,HKQuantityTypeRespiratoryRate,watchOS,2024-08-06,neutral,False,16
+developer_forum,THREAD5096,SwiftUI + HealthKit: displaying RespiratoryRate in charts,HKWorkoutTypeSwimming,watchOS,2024-08-06,neutral,False,16
+developer_forum,THREAD5096,SwiftUI + HealthKit: displaying RespiratoryRate in charts,HKQuantityTypeActiveEnergyBurned,watchOS,2024-08-06,neutral,False,16
+developer_forum,THREAD5097,Unit conversion problems with BodyFatPercentage,HKQuantityTypeBodyFatPercentage,Fitness,2022-12-09,negative,False,17
+developer_forum,THREAD5097,Unit conversion problems with BodyFatPercentage,HKQuantityTypeAppleStandTime,Fitness,2022-12-09,negative,False,17
+developer_forum,THREAD5097,Unit conversion problems with BodyFatPercentage,HKQuantityTypeOxygenSaturation,Fitness,2022-12-09,negative,False,17
+developer_forum,THREAD5098,WWDC23: new cycling data types — anyone using BasalEnergyBurned?,HKQuantityTypeBasalEnergyBurned,HealthKit,2025-09-25,neutral,True,33
+developer_forum,THREAD5098,WWDC23: new cycling data types — anyone using BasalEnergyBurned?,HKQuantityTypeCyclingSpeed,HealthKit,2025-09-25,neutral,True,33
+developer_forum,THREAD5098,WWDC23: new cycling data types — anyone using BasalEnergyBurned?,HKQuantityTypeCyclingFTP,HealthKit,2025-09-25,neutral,True,33
+developer_forum,THREAD5099,Authorization issue with FlightsClimbed,HKQuantityTypeFlightsClimbed,iOS,2023-04-03,neutral,False,45
+github,REPO3000,hk-sync-dashboard,HKQuantityTypeHeight,Swift,2021-09-06,,True,835
+github,REPO3000,hk-sync-dashboard,HKQuantityTypeBodyFatPercentage,Swift,2021-09-06,,True,835
+github,REPO3000,hk-sync-dashboard,HKQuantityTypeAppleExerciseTime,Swift,2021-09-06,,True,835
+github,REPO3000,hk-sync-dashboard,HKQuantityTypeFlightsClimbed,Swift,2021-09-06,,True,835
+github,REPO3000,hk-sync-dashboard,HKQuantityTypeStepCount,Swift,2021-09-06,,True,835
+github,REPO3000,hk-sync-dashboard,HKQuantityTypeBloodPressureDiastolic,Swift,2021-09-06,,True,835
+github,REPO3000,hk-sync-dashboard,HKQuantityTypeCyclingFTP,Swift,2021-09-06,,True,835
+github,REPO3001,fitness-logger,HKQuantityTypeAppleExerciseTime,Swift,2021-02-14,,False,2121
+github,REPO3001,fitness-logger,HKQuantityTypeBloodPressureDiastolic,Swift,2021-02-14,,False,2121
+github,REPO3002,fitness-companion,HKQuantityTypeActiveEnergyBurned,Flutter,2024-03-21,,True,415
+github,REPO3002,fitness-companion,HKQuantityTypeDietaryWater,Flutter,2024-03-21,,True,415
+github,REPO3002,fitness-companion,HKQuantityTypeCyclingCadence,Flutter,2024-03-21,,True,415
+github,REPO3003,ios-health-watchos-app,HKQuantityTypeBloodPressureDiastolic,Swift,2021-11-01,,True,2293
+github,REPO3003,ios-health-watchos-app,HKQuantityTypeCyclingPower,Swift,2021-11-01,,True,2293
+github,REPO3003,ios-health-watchos-app,HKQuantityTypeCyclingFTP,Swift,2021-11-01,,True,2293
+github,REPO3004,myhealth-api,HKQuantityTypeHeight,Swift,2024-07-15,,True,4308
+github,REPO3004,myhealth-api,HKQuantityTypeRestingHeartRate,Swift,2024-07-15,,True,4308
+github,REPO3004,myhealth-api,HKQuantityTypeBloodGlucose,Swift,2024-07-15,,True,4308
+github,REPO3004,myhealth-api,HKQuantityTypeVO2Max,Swift,2024-07-15,,True,4308
+github,REPO3004,myhealth-api,HKQuantityTypeDietaryWater,Swift,2024-07-15,,True,4308
+github,REPO3004,myhealth-api,HKQuantityTypeHeartRate,Swift,2024-07-15,,True,4308
+github,REPO3004,myhealth-api,HKQuantityTypeCyclingSpeed,Swift,2024-07-15,,True,4308
+github,REPO3005,health-watchos-app,HKWorkoutTypeHIIT,Kotlin,2025-07-19,,True,1795
+github,REPO3005,health-watchos-app,HKQuantityTypeRestingHeartRate,Kotlin,2025-07-19,,True,1795
+github,REPO3005,health-watchos-app,HKQuantityTypeBloodPressureSystolic,Kotlin,2025-07-19,,True,1795
+github,REPO3005,health-watchos-app,HKQuantityTypeDietaryEnergyConsumed,Kotlin,2025-07-19,,True,1795
+github,REPO3005,health-watchos-app,HKQuantityTypeDistanceCycling,Kotlin,2025-07-19,,True,1795
+github,REPO3005,health-watchos-app,HKQuantityTypeCyclingCadence,Kotlin,2025-07-19,,True,1795
+github,REPO3006,swift-health-analyzer,HKWorkoutTypeYoga,Flutter,2022-03-26,,True,459
+github,REPO3006,swift-health-analyzer,HKQuantityTypeDistanceCycling,Flutter,2022-03-26,,True,459
+github,REPO3006,swift-health-analyzer,HKQuantityTypeBodyMassIndex,Flutter,2022-03-26,,True,459
+github,REPO3006,swift-health-analyzer,HKQuantityTypeCyclingPower,Flutter,2022-03-26,,True,459
+github,REPO3007,apple-health-charts,HKQuantityTypeDistanceCycling,Swift,2024-02-29,,True,2881
+github,REPO3007,apple-health-charts,HKQuantityTypeOxygenSaturation,Swift,2024-02-29,,True,2881
+github,REPO3007,apple-health-charts,HKQuantityTypeCyclingFTP,Swift,2024-02-29,,True,2881
+github,REPO3008,fitness-watchos-app,HKQuantityTypeHeight,Swift,2022-02-17,,True,2718
+github,REPO3008,fitness-watchos-app,HKQuantityTypeFlightsClimbed,Swift,2022-02-17,,True,2718
+github,REPO3008,fitness-watchos-app,HKQuantityTypeRestingHeartRate,Swift,2022-02-17,,True,2718
+github,REPO3008,fitness-watchos-app,HKQuantityTypeHeartRate,Swift,2022-02-17,,True,2718
+github,REPO3008,fitness-watchos-app,HKQuantityTypeActiveEnergyBurned,Swift,2022-02-17,,True,2718
+github,REPO3008,fitness-watchos-app,HKQuantityTypeCyclingSpeed,Swift,2022-02-17,,True,2718
+github,REPO3008,fitness-watchos-app,HKQuantityTypeCyclingCadence,Swift,2022-02-17,,True,2718
+github,REPO3009,apple-health-reader,HKQuantityTypeStepCount,React Native,2021-05-29,,True,4312
+github,REPO3009,apple-health-reader,HKQuantityTypeCyclingSpeed,React Native,2021-05-29,,True,4312
+github,REPO3009,apple-health-reader,HKQuantityTypeCyclingCadence,React Native,2021-05-29,,True,4312
+github,REPO3009,apple-health-reader,HKQuantityTypeCyclingFTP,React Native,2021-05-29,,True,4312
+github,REPO3010,ios-health-export,HKQuantityTypeHeight,Swift,2022-10-12,,False,3992
+github,REPO3010,ios-health-export,HKQuantityTypeOxygenSaturation,Swift,2022-10-12,,False,3992
+github,REPO3010,ios-health-export,HKQuantityTypeBasalEnergyBurned,Swift,2022-10-12,,False,3992
+github,REPO3011,hk-sync-manager,HKWorkoutTypeRunning,Flutter,2021-01-04,,False,1456
+github,REPO3011,hk-sync-manager,HKQuantityTypeDistanceCycling,Flutter,2021-01-04,,False,1456
+github,REPO3012,myhealth-dashboard,HKQuantityTypeDistanceSwimming,Swift,2022-11-10,,False,4065
+github,REPO3012,myhealth-dashboard,HKQuantityTypeOxygenSaturation,Swift,2022-11-10,,False,4065
+github,REPO3013,fitness-manager,HKQuantityTypeFlightsClimbed,Kotlin,2021-01-24,,False,2751
+github,REPO3013,fitness-manager,HKCategoryTypeSleepAnalysis,Kotlin,2021-01-24,,False,2751
+github,REPO3013,fitness-manager,HKQuantityTypeDietaryWater,Kotlin,2021-01-24,,False,2751
+github,REPO3014,fitness-api,HKQuantityTypeActiveEnergyBurned,React Native,2023-02-15,,True,3392
+github,REPO3014,fitness-api,HKQuantityTypeBloodPressureSystolic,React Native,2023-02-15,,True,3392
+github,REPO3014,fitness-api,HKQuantityTypeBodyFatPercentage,React Native,2023-02-15,,True,3392
+github,REPO3014,fitness-api,HKWorkoutTypeHIIT,React Native,2023-02-15,,True,3392
+github,REPO3014,fitness-api,HKQuantityTypeDistanceWalkingRunning,React Native,2023-02-15,,True,3392
+github,REPO3014,fitness-api,HKWorkoutTypeSwimming,React Native,2023-02-15,,True,3392
+github,REPO3014,fitness-api,HKQuantityTypeCyclingSpeed,React Native,2023-02-15,,True,3392
+github,REPO3015,hk-watchos-app,HKCategoryTypeSleepAnalysis,React Native,2021-06-01,,True,2140
+github,REPO3015,hk-watchos-app,HKWorkoutTypeYoga,React Native,2021-06-01,,True,2140
+github,REPO3015,hk-watchos-app,HKWorkoutTypeRunning,React Native,2021-06-01,,True,2140
+github,REPO3015,hk-watchos-app,HKQuantityTypeBodyMassIndex,React Native,2021-06-01,,True,2140
+github,REPO3015,hk-watchos-app,HKQuantityTypeFlightsClimbed,React Native,2021-06-01,,True,2140
+github,REPO3015,hk-watchos-app,HKQuantityTypeCyclingCadence,React Native,2021-06-01,,True,2140
+github,REPO3015,hk-watchos-app,HKQuantityTypeCyclingFTP,React Native,2021-06-01,,True,2140
+github,REPO3016,ios-health-charts,HKQuantityTypeActiveEnergyBurned,Swift,2021-04-20,,False,3557
+github,REPO3016,ios-health-charts,HKQuantityTypeVO2Max,Swift,2021-04-20,,False,3557
+github,REPO3016,ios-health-charts,HKQuantityTypeDietaryEnergyConsumed,Swift,2021-04-20,,False,3557
+github,REPO3016,ios-health-charts,HKQuantityTypeOxygenSaturation,Swift,2021-04-20,,False,3557
+github,REPO3016,ios-health-charts,HKQuantityTypeDistanceSwimming,Swift,2021-04-20,,False,3557
+github,REPO3016,ios-health-charts,HKWorkoutTypeHIIT,Swift,2021-04-20,,False,3557
+github,REPO3017,health-widget,HKQuantityTypeBloodGlucose,Swift,2021-07-16,,False,2437
+github,REPO3017,health-widget,HKWorkoutTypeCycling,Swift,2021-07-16,,False,2437
+github,REPO3018,ios-health-watchos-app4,HKQuantityTypeBloodPressureSystolic,Swift,2021-07-18,,True,3935
+github,REPO3018,ios-health-watchos-app4,HKQuantityTypeCyclingSpeed,Swift,2021-07-18,,True,3935
+github,REPO3018,ios-health-watchos-app4,HKQuantityTypeCyclingPower,Swift,2021-07-18,,True,3935
+github,REPO3019,workout-sync,HKQuantityTypeAppleStandTime,React Native,2022-01-14,,True,4458
+github,REPO3019,workout-sync,HKQuantityTypeDistanceWalkingRunning,React Native,2022-01-14,,True,4458
+github,REPO3019,workout-sync,HKQuantityTypeHeight,React Native,2022-01-14,,True,4458
+github,REPO3019,workout-sync,HKWorkoutTypeHIIT,React Native,2022-01-14,,True,4458
+github,REPO3019,workout-sync,HKQuantityTypeCyclingFTP,React Native,2022-01-14,,True,4458
+github,REPO3020,health-charts,HKQuantityTypeHeartRate,React Native,2024-09-30,,True,793
+github,REPO3020,health-charts,HKQuantityTypeBodyFatPercentage,React Native,2024-09-30,,True,793
+github,REPO3020,health-charts,HKQuantityTypeRespiratoryRate,React Native,2024-09-30,,True,793
+github,REPO3020,health-charts,HKQuantityTypeBodyMassIndex,React Native,2024-09-30,,True,793
+github,REPO3020,health-charts,HKQuantityTypeCyclingCadence,React Native,2024-09-30,,True,793
+github,REPO3021,ios-health-api,HKQuantityTypeHeartRate,Swift,2022-09-05,,False,1931
+github,REPO3021,ios-health-api,HKQuantityTypeAppleExerciseTime,Swift,2022-09-05,,False,1931
+github,REPO3021,ios-health-api,HKQuantityTypeBloodPressureDiastolic,Swift,2022-09-05,,False,1931
+github,REPO3021,ios-health-api,HKQuantityTypeWalkingHeartRateAverage,Swift,2022-09-05,,False,1931
+github,REPO3021,ios-health-api,HKQuantityTypeBloodGlucose,Swift,2022-09-05,,False,1931
+github,REPO3022,ios-health-dashboard,HKQuantityTypeDistanceCycling,Objective-C,2025-07-14,,True,1370
+github,REPO3022,ios-health-dashboard,HKQuantityTypeDietaryWater,Objective-C,2025-07-14,,True,1370
+github,REPO3022,ios-health-dashboard,HKQuantityTypeWalkingHeartRateAverage,Objective-C,2025-07-14,,True,1370
+github,REPO3022,ios-health-dashboard,HKWorkoutTypeHIIT,Objective-C,2025-07-14,,True,1370
+github,REPO3022,ios-health-dashboard,HKWorkoutTypeRunning,Objective-C,2025-07-14,,True,1370
+github,REPO3022,ios-health-dashboard,HKQuantityTypeCyclingPower,Objective-C,2025-07-14,,True,1370
+github,REPO3023,ios-health-sync,HKQuantityTypeBloodGlucose,React Native,2023-03-25,,True,3180
+github,REPO3023,ios-health-sync,HKQuantityTypeBodyMass,React Native,2023-03-25,,True,3180
+github,REPO3023,ios-health-sync,HKQuantityTypeAppleExerciseTime,React Native,2023-03-25,,True,3180
+github,REPO3023,ios-health-sync,HKCategoryTypeSleepAnalysis,React Native,2023-03-25,,True,3180
+github,REPO3023,ios-health-sync,HKQuantityTypeBasalEnergyBurned,React Native,2023-03-25,,True,3180
+github,REPO3023,ios-health-sync,HKQuantityTypeDistanceSwimming,React Native,2023-03-25,,True,3180
+github,REPO3023,ios-health-sync,HKQuantityTypeCyclingFTP,React Native,2023-03-25,,True,3180
+github,REPO3024,hk-sync-companion,HKWorkoutTypeHIIT,Swift,2024-03-06,,True,1226
+github,REPO3024,hk-sync-companion,HKQuantityTypeCyclingFTP,Swift,2024-03-06,,True,1226
+github,REPO3025,myhealth-export,HKQuantityTypeAppleStandTime,Kotlin,2021-12-19,,False,3876
+github,REPO3025,myhealth-export,HKQuantityTypeVO2Max,Kotlin,2021-12-19,,False,3876
+github,REPO3025,myhealth-export,HKQuantityTypeDietaryWater,Kotlin,2021-12-19,,False,3876
+github,REPO3026,ios-health-logger,HKQuantityTypeDistanceSwimming,Swift,2023-02-02,,True,3893
+github,REPO3026,ios-health-logger,HKWorkoutTypeRunning,Swift,2023-02-02,,True,3893
+github,REPO3026,ios-health-logger,HKWorkoutTypeCycling,Swift,2023-02-02,,True,3893
+github,REPO3026,ios-health-logger,HKQuantityTypeBloodPressureDiastolic,Swift,2023-02-02,,True,3893
+github,REPO3026,ios-health-logger,HKQuantityTypeHeartRate,Swift,2023-02-02,,True,3893
+github,REPO3026,ios-health-logger,HKQuantityTypeCyclingFTP,Swift,2023-02-02,,True,3893
+github,REPO3027,workout-sample,HKQuantityTypeAppleExerciseTime,React Native,2025-08-19,,True,3630
+github,REPO3027,workout-sample,HKQuantityTypeRestingHeartRate,React Native,2025-08-19,,True,3630
+github,REPO3027,workout-sample,HKQuantityTypeAppleStandTime,React Native,2025-08-19,,True,3630
+github,REPO3027,workout-sample,HKQuantityTypeCyclingPower,React Native,2025-08-19,,True,3630
+github,REPO3027,workout-sample,HKQuantityTypeCyclingFTP,React Native,2025-08-19,,True,3630
+github,REPO3028,ios-health-sync5,HKQuantityTypeBodyMass,Kotlin,2021-05-15,,False,4222
+github,REPO3028,ios-health-sync5,HKQuantityTypeDietaryEnergyConsumed,Kotlin,2021-05-15,,False,4222
+github,REPO3028,ios-health-sync5,HKQuantityTypeAppleExerciseTime,Kotlin,2021-05-15,,False,4222
+github,REPO3028,ios-health-sync5,HKQuantityTypeBloodGlucose,Kotlin,2021-05-15,,False,4222
+github,REPO3029,hk-sync-kit,HKWorkoutTypeYoga,Swift,2022-05-26,,True,1645
+github,REPO3029,hk-sync-kit,HKQuantityTypeAppleStandTime,Swift,2022-05-26,,True,1645
+github,REPO3029,hk-sync-kit,HKQuantityTypeCyclingCadence,Swift,2022-05-26,,True,1645
+github,REPO3030,health-widget6,HKQuantityTypeAppleExerciseTime,Swift,2023-07-03,,False,4005
+github,REPO3030,health-widget6,HKQuantityTypeRespiratoryRate,Swift,2023-07-03,,False,4005
+github,REPO3030,health-widget6,HKQuantityTypeWalkingHeartRateAverage,Swift,2023-07-03,,False,4005
+github,REPO3031,swift-health-manager,HKQuantityTypeFlightsClimbed,Objective-C,2025-10-15,,True,407
+github,REPO3031,swift-health-manager,HKQuantityTypeAppleExerciseTime,Objective-C,2025-10-15,,True,407
+github,REPO3031,swift-health-manager,HKQuantityTypeDietaryWater,Objective-C,2025-10-15,,True,407
+github,REPO3031,swift-health-manager,HKQuantityTypeCyclingCadence,Objective-C,2025-10-15,,True,407
+github,REPO3031,swift-health-manager,HKQuantityTypeCyclingFTP,Objective-C,2025-10-15,,True,407
+github,REPO3032,fitness-widget,HKCategoryTypeSleepAnalysis,Swift,2021-12-21,,True,1084
+github,REPO3032,fitness-widget,HKQuantityTypeBloodGlucose,Swift,2021-12-21,,True,1084
+github,REPO3032,fitness-widget,HKQuantityTypeWalkingHeartRateAverage,Swift,2021-12-21,,True,1084
+github,REPO3032,fitness-widget,HKQuantityTypeCyclingSpeed,Swift,2021-12-21,,True,1084
+github,REPO3032,fitness-widget,HKQuantityTypeCyclingFTP,Swift,2021-12-21,,True,1084
+github,REPO3033,myhealth-sample,HKWorkoutTypeCycling,Swift,2021-07-29,,False,3254
+github,REPO3033,myhealth-sample,HKCategoryTypeSleepAnalysis,Swift,2021-07-29,,False,3254
+github,REPO3033,myhealth-sample,HKQuantityTypeBodyFatPercentage,Swift,2021-07-29,,False,3254
+github,REPO3033,myhealth-sample,HKQuantityTypeBloodGlucose,Swift,2021-07-29,,False,3254
+github,REPO3033,myhealth-sample,HKQuantityTypeBloodPressureDiastolic,Swift,2021-07-29,,False,3254
+github,REPO3033,myhealth-sample,HKQuantityTypeBloodPressureSystolic,Swift,2021-07-29,,False,3254
+github,REPO3034,hk-sync-manager6,HKWorkoutTypeRunning,Kotlin,2024-12-27,,True,2140
+github,REPO3034,hk-sync-manager6,HKQuantityTypeDistanceWalkingRunning,Kotlin,2024-12-27,,True,2140
+github,REPO3034,hk-sync-manager6,HKQuantityTypeRestingHeartRate,Kotlin,2024-12-27,,True,2140
+github,REPO3034,hk-sync-manager6,HKQuantityTypeCyclingSpeed,Kotlin,2024-12-27,,True,2140
+github,REPO3035,hk-sync-api,HKWorkoutTypeHIIT,Python,2021-02-22,,False,1147
+github,REPO3036,workout-demo,HKQuantityTypeBloodPressureDiastolic,Python,2023-12-31,,True,1822
+github,REPO3036,workout-demo,HKWorkoutTypeSwimming,Python,2023-12-31,,True,1822
+github,REPO3036,workout-demo,HKQuantityTypeHeartRate,Python,2023-12-31,,True,1822
+github,REPO3036,workout-demo,HKQuantityTypeDistanceCycling,Python,2023-12-31,,True,1822
+github,REPO3036,workout-demo,HKQuantityTypeCyclingCadence,Python,2023-12-31,,True,1822
+github,REPO3037,health-analyzer,HKQuantityTypeAppleStandTime,Swift,2025-07-14,,False,2119
+github,REPO3037,health-analyzer,HKQuantityTypeFlightsClimbed,Swift,2025-07-14,,False,2119
+github,REPO3037,health-analyzer,HKQuantityTypeAppleExerciseTime,Swift,2025-07-14,,False,2119
+github,REPO3038,health-sync,HKQuantityTypeBloodPressureSystolic,Python,2022-08-26,,False,2135
+github,REPO3038,health-sync,HKQuantityTypeBodyMassIndex,Python,2022-08-26,,False,2135
+github,REPO3039,hk-watchos-app2,HKQuantityTypeDistanceCycling,Objective-C,2021-10-09,,False,443
+github,REPO3039,hk-watchos-app2,HKQuantityTypeDietaryEnergyConsumed,Objective-C,2021-10-09,,False,443
+github,REPO3039,hk-watchos-app2,HKQuantityTypeDistanceSwimming,Objective-C,2021-10-09,,False,443
+github,REPO3039,hk-watchos-app2,HKQuantityTypeActiveEnergyBurned,Objective-C,2021-10-09,,False,443
+github,REPO3039,hk-watchos-app2,HKQuantityTypeRestingHeartRate,Objective-C,2021-10-09,,False,443
+github,REPO3039,hk-watchos-app2,HKQuantityTypeBodyMass,Objective-C,2021-10-09,,False,443
+github,REPO3040,health-bridge,HKQuantityTypeDietaryWater,Swift,2024-07-23,,True,1449
+github,REPO3040,health-bridge,HKQuantityTypeDietaryEnergyConsumed,Swift,2024-07-23,,True,1449
+github,REPO3040,health-bridge,HKQuantityTypeRespiratoryRate,Swift,2024-07-23,,True,1449
+github,REPO3040,health-bridge,HKQuantityTypeBasalEnergyBurned,Swift,2024-07-23,,True,1449
+github,REPO3040,health-bridge,HKQuantityTypeOxygenSaturation,Swift,2024-07-23,,True,1449
+github,REPO3040,health-bridge,HKQuantityTypeCyclingPower,Swift,2024-07-23,,True,1449
+github,REPO3040,health-bridge,HKQuantityTypeCyclingCadence,Swift,2024-07-23,,True,1449
+github,REPO3041,workout-widget,HKQuantityTypeDistanceCycling,Flutter,2023-05-30,,True,3553
+github,REPO3041,workout-widget,HKWorkoutTypeYoga,Flutter,2023-05-30,,True,3553
+github,REPO3041,workout-widget,HKQuantityTypeCyclingSpeed,Flutter,2023-05-30,,True,3553
+github,REPO3041,workout-widget,HKQuantityTypeCyclingFTP,Flutter,2023-05-30,,True,3553
+github,REPO3042,swift-health-kit,HKQuantityTypeHeartRate,Swift,2021-02-06,,False,4351
+github,REPO3043,fitness-api7,HKQuantityTypeBasalEnergyBurned,React Native,2025-01-30,,True,2383
+github,REPO3043,fitness-api7,HKQuantityTypeDistanceWalkingRunning,React Native,2025-01-30,,True,2383
+github,REPO3043,fitness-api7,HKQuantityTypeBloodPressureDiastolic,React Native,2025-01-30,,True,2383
+github,REPO3043,fitness-api7,HKQuantityTypeCyclingCadence,React Native,2025-01-30,,True,2383
+github,REPO3043,fitness-api7,HKQuantityTypeCyclingFTP,React Native,2025-01-30,,True,2383
+github,REPO3044,apple-health-reader9,HKWorkoutTypeYoga,Swift,2025-02-12,,False,1075
+github,REPO3044,apple-health-reader9,HKQuantityTypeBodyMass,Swift,2025-02-12,,False,1075
+github,REPO3044,apple-health-reader9,HKQuantityTypeFlightsClimbed,Swift,2025-02-12,,False,1075
+github,REPO3045,myhealth-analyzer,HKQuantityTypeDistanceWalkingRunning,Swift,2021-04-10,,False,4381
+github,REPO3045,myhealth-analyzer,HKQuantityTypeBloodPressureSystolic,Swift,2021-04-10,,False,4381
+github,REPO3046,hk-tracker,HKWorkoutTypeCycling,Swift,2024-11-24,,True,1255
+github,REPO3046,hk-tracker,HKQuantityTypeCyclingSpeed,Swift,2024-11-24,,True,1255
+github,REPO3046,hk-tracker,HKQuantityTypeCyclingCadence,Swift,2024-11-24,,True,1255
+github,REPO3047,hk-analyzer,HKQuantityTypeDistanceSwimming,Swift,2025-05-27,,False,2316
+github,REPO3047,hk-analyzer,HKWorkoutTypeCycling,Swift,2025-05-27,,False,2316
+github,REPO3047,hk-analyzer,HKQuantityTypeBasalEnergyBurned,Swift,2025-05-27,,False,2316
+github,REPO3048,swift-health-widget,HKQuantityTypeBodyMass,Python,2022-03-02,,True,4491
+github,REPO3048,swift-health-widget,HKWorkoutTypeYoga,Python,2022-03-02,,True,4491
+github,REPO3048,swift-health-widget,HKQuantityTypeBodyFatPercentage,Python,2022-03-02,,True,4491
+github,REPO3048,swift-health-widget,HKQuantityTypeAppleExerciseTime,Python,2022-03-02,,True,4491
+github,REPO3048,swift-health-widget,HKQuantityTypeWalkingHeartRateAverage,Python,2022-03-02,,True,4491
+github,REPO3048,swift-health-widget,HKQuantityTypeCyclingFTP,Python,2022-03-02,,True,4491
+github,REPO3049,healthkit-tracker,HKQuantityTypeActiveEnergyBurned,Objective-C,2024-08-12,,True,830
+github,REPO3049,healthkit-tracker,HKQuantityTypeDistanceWalkingRunning,Objective-C,2024-08-12,,True,830
+github,REPO3049,healthkit-tracker,HKQuantityTypeAppleExerciseTime,Objective-C,2024-08-12,,True,830
+github,REPO3049,healthkit-tracker,HKQuantityTypeDistanceCycling,Objective-C,2024-08-12,,True,830
+github,REPO3049,healthkit-tracker,HKWorkoutTypeRunning,Objective-C,2024-08-12,,True,830
+github,REPO3049,healthkit-tracker,HKQuantityTypeRestingHeartRate,Objective-C,2024-08-12,,True,830
+github,REPO3049,healthkit-tracker,HKQuantityTypeCyclingSpeed,Objective-C,2024-08-12,,True,830
+github,REPO3049,healthkit-tracker,HKQuantityTypeCyclingPower,Objective-C,2024-08-12,,True,830
+github,REPO3050,workout-demo9,HKQuantityTypeDistanceWalkingRunning,Swift,2025-02-21,,False,2562
+github,REPO3051,hk-dashboard,HKQuantityTypeAppleStandTime,React Native,2021-07-10,,True,2198
+github,REPO3051,hk-dashboard,HKQuantityTypeCyclingSpeed,React Native,2021-07-10,,True,2198
+github,REPO3052,apple-health-export,HKQuantityTypeBloodPressureDiastolic,Swift,2021-09-29,,False,1367
+github,REPO3052,apple-health-export,HKQuantityTypeRespiratoryRate,Swift,2021-09-29,,False,1367
+github,REPO3052,apple-health-export,HKQuantityTypeBodyFatPercentage,Swift,2021-09-29,,False,1367
+github,REPO3052,apple-health-export,HKQuantityTypeAppleExerciseTime,Swift,2021-09-29,,False,1367
+github,REPO3053,apple-health-export8,HKQuantityTypeRestingHeartRate,Swift,2023-09-27,,True,1071
+github,REPO3053,apple-health-export8,HKWorkoutTypeHIIT,Swift,2023-09-27,,True,1071
+github,REPO3053,apple-health-export8,HKQuantityTypeDistanceCycling,Swift,2023-09-27,,True,1071
+github,REPO3053,apple-health-export8,HKWorkoutTypeRunning,Swift,2023-09-27,,True,1071
+github,REPO3053,apple-health-export8,HKQuantityTypeRespiratoryRate,Swift,2023-09-27,,True,1071
+github,REPO3053,apple-health-export8,HKQuantityTypeCyclingSpeed,Swift,2023-09-27,,True,1071
+github,REPO3053,apple-health-export8,HKQuantityTypeCyclingFTP,Swift,2023-09-27,,True,1071
+github,REPO3054,swift-health-dashboard,HKQuantityTypeBodyFatPercentage,React Native,2025-11-24,,True,1835
+github,REPO3054,swift-health-dashboard,HKQuantityTypeCyclingPower,React Native,2025-11-24,,True,1835
+github,REPO3055,myhealth-export8,HKWorkoutTypeSwimming,Swift,2024-08-10,,True,448
+github,REPO3055,myhealth-export8,HKQuantityTypeBodyMassIndex,Swift,2024-08-10,,True,448
+github,REPO3055,myhealth-export8,HKQuantityTypeRestingHeartRate,Swift,2024-08-10,,True,448
+github,REPO3055,myhealth-export8,HKQuantityTypeBloodPressureSystolic,Swift,2024-08-10,,True,448
+github,REPO3055,myhealth-export8,HKWorkoutTypeRunning,Swift,2024-08-10,,True,448
+github,REPO3055,myhealth-export8,HKWorkoutTypeHIIT,Swift,2024-08-10,,True,448
+github,REPO3055,myhealth-export8,HKQuantityTypeCyclingPower,Swift,2024-08-10,,True,448
+github,REPO3056,swift-health-watchos-app,HKQuantityTypeActiveEnergyBurned,Flutter,2024-08-10,,True,1825
+github,REPO3056,swift-health-watchos-app,HKWorkoutTypeYoga,Flutter,2024-08-10,,True,1825
+github,REPO3056,swift-health-watchos-app,HKQuantityTypeCyclingFTP,Flutter,2024-08-10,,True,1825
+github,REPO3057,fitness-sync,HKQuantityTypeRespiratoryRate,Flutter,2023-04-07,,True,146
+github,REPO3057,fitness-sync,HKWorkoutTypeHIIT,Flutter,2023-04-07,,True,146
+github,REPO3057,fitness-sync,HKQuantityTypeDistanceCycling,Flutter,2023-04-07,,True,146
+github,REPO3057,fitness-sync,HKQuantityTypeActiveEnergyBurned,Flutter,2023-04-07,,True,146
+github,REPO3057,fitness-sync,HKQuantityTypeCyclingCadence,Flutter,2023-04-07,,True,146
+github,REPO3058,hk-sync-tracker,HKWorkoutTypeHIIT,Python,2024-10-07,,False,1695
+github,REPO3059,health-manager,HKQuantityTypeAppleExerciseTime,React Native,2024-09-07,,False,3876
+github,REPO3060,swift-health-export,HKWorkoutTypeYoga,React Native,2023-12-06,,True,2392
+github,REPO3060,swift-health-export,HKQuantityTypeCyclingPower,React Native,2023-12-06,,True,2392
+github,REPO3061,healthkit-charts,HKQuantityTypeBasalEnergyBurned,Objective-C,2023-07-26,,True,3219
+github,REPO3061,healthkit-charts,HKQuantityTypeAppleExerciseTime,Objective-C,2023-07-26,,True,3219
+github,REPO3061,healthkit-charts,HKWorkoutTypeCycling,Objective-C,2023-07-26,,True,3219
+github,REPO3061,healthkit-charts,HKWorkoutTypeSwimming,Objective-C,2023-07-26,,True,3219
+github,REPO3061,healthkit-charts,HKQuantityTypeCyclingPower,Objective-C,2023-07-26,,True,3219
+github,REPO3061,healthkit-charts,HKQuantityTypeCyclingFTP,Objective-C,2023-07-26,,True,3219
+github,REPO3062,hk-bridge,HKQuantityTypeDietaryEnergyConsumed,Swift,2024-04-21,,True,3747
+github,REPO3062,hk-bridge,HKQuantityTypeCyclingCadence,Swift,2024-04-21,,True,3747
+github,REPO3063,healthkit-analyzer,HKQuantityTypeHeartRate,Swift,2025-07-28,,False,1423
+github,REPO3063,healthkit-analyzer,HKQuantityTypeVO2Max,Swift,2025-07-28,,False,1423
+github,REPO3063,healthkit-analyzer,HKQuantityTypeBloodGlucose,Swift,2025-07-28,,False,1423
+github,REPO3063,healthkit-analyzer,HKQuantityTypeAppleExerciseTime,Swift,2025-07-28,,False,1423
+github,REPO3063,healthkit-analyzer,HKQuantityTypeDistanceCycling,Swift,2025-07-28,,False,1423
+github,REPO3063,healthkit-analyzer,HKQuantityTypeRestingHeartRate,Swift,2025-07-28,,False,1423
+github,REPO3064,hk-kit,HKQuantityTypeDistanceSwimming,Swift,2023-07-17,,False,2809
+github,REPO3064,hk-kit,HKQuantityTypeDietaryEnergyConsumed,Swift,2023-07-17,,False,2809
+github,REPO3064,hk-kit,HKQuantityTypeOxygenSaturation,Swift,2023-07-17,,False,2809
+github,REPO3064,hk-kit,HKQuantityTypeWalkingHeartRateAverage,Swift,2023-07-17,,False,2809
+github,REPO3064,hk-kit,HKQuantityTypeBloodPressureDiastolic,Swift,2023-07-17,,False,2809
+github,REPO3064,hk-kit,HKQuantityTypeBloodGlucose,Swift,2023-07-17,,False,2809
+github,REPO3065,apple-health-bridge,HKWorkoutTypeCycling,Kotlin,2022-03-06,,False,1781
+github,REPO3065,apple-health-bridge,HKQuantityTypeDietaryWater,Kotlin,2022-03-06,,False,1781
+github,REPO3065,apple-health-bridge,HKWorkoutTypeSwimming,Kotlin,2022-03-06,,False,1781
+github,REPO3065,apple-health-bridge,HKQuantityTypeWalkingHeartRateAverage,Kotlin,2022-03-06,,False,1781
+github,REPO3065,apple-health-bridge,HKQuantityTypeHeight,Kotlin,2022-03-06,,False,1781
+github,REPO3066,health-logger,HKCategoryTypeSleepAnalysis,Kotlin,2025-03-12,,True,3420
+github,REPO3066,health-logger,HKQuantityTypeFlightsClimbed,Kotlin,2025-03-12,,True,3420
+github,REPO3066,health-logger,HKQuantityTypeWalkingHeartRateAverage,Kotlin,2025-03-12,,True,3420
+github,REPO3066,health-logger,HKQuantityTypeVO2Max,Kotlin,2025-03-12,,True,3420
+github,REPO3066,health-logger,HKWorkoutTypeCycling,Kotlin,2025-03-12,,True,3420
+github,REPO3066,health-logger,HKQuantityTypeDietaryEnergyConsumed,Kotlin,2025-03-12,,True,3420
+github,REPO3066,health-logger,HKQuantityTypeCyclingPower,Kotlin,2025-03-12,,True,3420
+github,REPO3067,ios-health-tracker,HKQuantityTypeDistanceWalkingRunning,Swift,2022-05-29,,True,2348
+github,REPO3067,ios-health-tracker,HKQuantityTypeStepCount,Swift,2022-05-29,,True,2348
+github,REPO3067,ios-health-tracker,HKQuantityTypeBloodPressureDiastolic,Swift,2022-05-29,,True,2348
+github,REPO3067,ios-health-tracker,HKQuantityTypeBasalEnergyBurned,Swift,2022-05-29,,True,2348
+github,REPO3067,ios-health-tracker,HKQuantityTypeHeartRate,Swift,2022-05-29,,True,2348
+github,REPO3067,ios-health-tracker,HKQuantityTypeCyclingPower,Swift,2022-05-29,,True,2348
+github,REPO3067,ios-health-tracker,HKQuantityTypeCyclingFTP,Swift,2022-05-29,,True,2348
+github,REPO3068,workout-widget2,HKQuantityTypeAppleExerciseTime,Kotlin,2023-11-13,,False,3186
+github,REPO3068,workout-widget2,HKQuantityTypeRespiratoryRate,Kotlin,2023-11-13,,False,3186
+github,REPO3068,workout-widget2,HKQuantityTypeDistanceWalkingRunning,Kotlin,2023-11-13,,False,3186
+github,REPO3069,healthkit-kit,HKQuantityTypeBloodGlucose,React Native,2024-07-21,,True,3630
+github,REPO3069,healthkit-kit,HKWorkoutTypeHIIT,React Native,2024-07-21,,True,3630
+github,REPO3069,healthkit-kit,HKWorkoutTypeRunning,React Native,2024-07-21,,True,3630
+github,REPO3069,healthkit-kit,HKQuantityTypeOxygenSaturation,React Native,2024-07-21,,True,3630
+github,REPO3069,healthkit-kit,HKQuantityTypeCyclingPower,React Native,2024-07-21,,True,3630
+github,REPO3070,hk-sync-widget,HKQuantityTypeBodyMass,Kotlin,2024-02-14,,True,3511
+github,REPO3070,hk-sync-widget,HKQuantityTypeHeight,Kotlin,2024-02-14,,True,3511
+github,REPO3070,hk-sync-widget,HKQuantityTypeRespiratoryRate,Kotlin,2024-02-14,,True,3511
+github,REPO3070,hk-sync-widget,HKQuantityTypeFlightsClimbed,Kotlin,2024-02-14,,True,3511
+github,REPO3070,hk-sync-widget,HKWorkoutTypeRunning,Kotlin,2024-02-14,,True,3511
+github,REPO3070,hk-sync-widget,HKQuantityTypeActiveEnergyBurned,Kotlin,2024-02-14,,True,3511
+github,REPO3070,hk-sync-widget,HKQuantityTypeCyclingSpeed,Kotlin,2024-02-14,,True,3511
+github,REPO3070,hk-sync-widget,HKQuantityTypeCyclingPower,Kotlin,2024-02-14,,True,3511
+github,REPO3071,myhealth-demo,HKQuantityTypeOxygenSaturation,Kotlin,2024-07-04,,True,417
+github,REPO3071,myhealth-demo,HKQuantityTypeCyclingCadence,Kotlin,2024-07-04,,True,417
+github,REPO3072,myhealth-manager,HKWorkoutTypeHIIT,Flutter,2023-05-02,,False,4139
+github,REPO3073,hk-manager,HKQuantityTypeDietaryWater,Swift,2024-02-24,,False,4346
+github,REPO3073,hk-manager,HKQuantityTypeBodyMass,Swift,2024-02-24,,False,4346
+github,REPO3074,hk-manager9,HKQuantityTypeDietaryWater,Swift,2025-06-19,,False,2630
+github,REPO3074,hk-manager9,HKCategoryTypeSleepAnalysis,Swift,2025-06-19,,False,2630
+github,REPO3075,ios-health-demo,HKWorkoutTypeSwimming,Objective-C,2024-08-27,,False,360
+github,REPO3075,ios-health-demo,HKQuantityTypeHeight,Objective-C,2024-08-27,,False,360
+github,REPO3075,ios-health-demo,HKQuantityTypeStepCount,Objective-C,2024-08-27,,False,360
+github,REPO3075,ios-health-demo,HKQuantityTypeDietaryEnergyConsumed,Objective-C,2024-08-27,,False,360
+github,REPO3075,ios-health-demo,HKQuantityTypeWalkingHeartRateAverage,Objective-C,2024-08-27,,False,360
+github,REPO3076,health-analyzer3,HKQuantityTypeFlightsClimbed,Objective-C,2024-07-13,,False,1727
+github,REPO3077,ios-health-export5,HKQuantityTypeAppleExerciseTime,React Native,2025-01-08,,True,195
+github,REPO3077,ios-health-export5,HKWorkoutTypeCycling,React Native,2025-01-08,,True,195
+github,REPO3077,ios-health-export5,HKQuantityTypeDietaryWater,React Native,2025-01-08,,True,195
+github,REPO3077,ios-health-export5,HKWorkoutTypeSwimming,React Native,2025-01-08,,True,195
+github,REPO3077,ios-health-export5,HKWorkoutTypeYoga,React Native,2025-01-08,,True,195
+github,REPO3077,ios-health-export5,HKQuantityTypeCyclingCadence,React Native,2025-01-08,,True,195
+github,REPO3078,hk-dashboard4,HKQuantityTypeVO2Max,Swift,2022-10-10,,False,3314
+github,REPO3078,hk-dashboard4,HKQuantityTypeActiveEnergyBurned,Swift,2022-10-10,,False,3314
+github,REPO3078,hk-dashboard4,HKQuantityTypeDistanceCycling,Swift,2022-10-10,,False,3314
+github,REPO3079,ios-health-export2,HKWorkoutTypeSwimming,Swift,2022-09-10,,True,2375
+github,REPO3079,ios-health-export2,HKQuantityTypeDistanceSwimming,Swift,2022-09-10,,True,2375
+github,REPO3079,ios-health-export2,HKQuantityTypeActiveEnergyBurned,Swift,2022-09-10,,True,2375
+github,REPO3079,ios-health-export2,HKWorkoutTypeYoga,Swift,2022-09-10,,True,2375
+github,REPO3079,ios-health-export2,HKQuantityTypeDietaryEnergyConsumed,Swift,2022-09-10,,True,2375
+github,REPO3079,ios-health-export2,HKQuantityTypeDistanceCycling,Swift,2022-09-10,,True,2375
+github,REPO3079,ios-health-export2,HKQuantityTypeCyclingSpeed,Swift,2022-09-10,,True,2375

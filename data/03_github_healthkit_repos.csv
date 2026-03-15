@@ -1,0 +1,81 @@
+repo_id,repo_name,stars,forks,last_updated,healthkit_types_used,language,has_cycling_support,readme_mentions_wwdc23
+REPO3000,hk-sync-dashboard,835,143,2021-09-06,HKQuantityTypeHeight; HKQuantityTypeBodyFatPercentage; HKQuantityTypeAppleExerciseTime; HKQuantityTypeFlightsClimbed; HKQuantityTypeStepCount; HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeCyclingFTP,Swift,True,True
+REPO3001,fitness-logger,2121,76,2021-02-14,HKQuantityTypeAppleExerciseTime; HKQuantityTypeBloodPressureDiastolic,Swift,False,False
+REPO3002,fitness-companion,415,172,2024-03-21,HKQuantityTypeActiveEnergyBurned; HKQuantityTypeDietaryWater; HKQuantityTypeCyclingCadence,Flutter,True,False
+REPO3003,ios-health-watchos-app,2293,456,2021-11-01,HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeCyclingPower; HKQuantityTypeCyclingFTP,Swift,True,False
+REPO3004,myhealth-api,4308,255,2024-07-15,HKQuantityTypeHeight; HKQuantityTypeRestingHeartRate; HKQuantityTypeBloodGlucose; HKQuantityTypeVO2Max; HKQuantityTypeDietaryWater; HKQuantityTypeHeartRate; HKQuantityTypeCyclingSpeed,Swift,True,False
+REPO3005,health-watchos-app,1795,30,2025-07-19,HKWorkoutTypeHIIT; HKQuantityTypeRestingHeartRate; HKQuantityTypeBloodPressureSystolic; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeDistanceCycling; HKQuantityTypeCyclingCadence,Kotlin,True,True
+REPO3006,swift-health-analyzer,459,782,2022-03-26,HKWorkoutTypeYoga; HKQuantityTypeDistanceCycling; HKQuantityTypeBodyMassIndex; HKQuantityTypeCyclingPower,Flutter,True,True
+REPO3007,apple-health-charts,2881,581,2024-02-29,HKQuantityTypeDistanceCycling; HKQuantityTypeOxygenSaturation; HKQuantityTypeCyclingFTP,Swift,True,True
+REPO3008,fitness-watchos-app,2718,628,2022-02-17,HKQuantityTypeHeight; HKQuantityTypeFlightsClimbed; HKQuantityTypeRestingHeartRate; HKQuantityTypeHeartRate; HKQuantityTypeActiveEnergyBurned; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingCadence,Swift,True,True
+REPO3009,apple-health-reader,4312,373,2021-05-29,HKQuantityTypeStepCount; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingCadence; HKQuantityTypeCyclingFTP,React Native,True,False
+REPO3010,ios-health-export,3992,664,2022-10-12,HKQuantityTypeHeight; HKQuantityTypeOxygenSaturation; HKQuantityTypeBasalEnergyBurned,Swift,False,False
+REPO3011,hk-sync-manager,1456,746,2021-01-04,HKWorkoutTypeRunning; HKQuantityTypeDistanceCycling,Flutter,False,False
+REPO3012,myhealth-dashboard,4065,144,2022-11-10,HKQuantityTypeDistanceSwimming; HKQuantityTypeOxygenSaturation,Swift,False,False
+REPO3013,fitness-manager,2751,457,2021-01-24,HKQuantityTypeFlightsClimbed; HKCategoryTypeSleepAnalysis; HKQuantityTypeDietaryWater,Kotlin,False,False
+REPO3014,fitness-api,3392,504,2023-02-15,HKQuantityTypeActiveEnergyBurned; HKQuantityTypeBloodPressureSystolic; HKQuantityTypeBodyFatPercentage; HKWorkoutTypeHIIT; HKQuantityTypeDistanceWalkingRunning; HKWorkoutTypeSwimming; HKQuantityTypeCyclingSpeed,React Native,True,True
+REPO3015,hk-watchos-app,2140,107,2021-06-01,HKCategoryTypeSleepAnalysis; HKWorkoutTypeYoga; HKWorkoutTypeRunning; HKQuantityTypeBodyMassIndex; HKQuantityTypeFlightsClimbed; HKQuantityTypeCyclingCadence; HKQuantityTypeCyclingFTP,React Native,True,True
+REPO3016,ios-health-charts,3557,160,2021-04-20,HKQuantityTypeActiveEnergyBurned; HKQuantityTypeVO2Max; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeOxygenSaturation; HKQuantityTypeDistanceSwimming; HKWorkoutTypeHIIT,Swift,False,False
+REPO3017,health-widget,2437,243,2021-07-16,HKQuantityTypeBloodGlucose; HKWorkoutTypeCycling,Swift,False,False
+REPO3018,ios-health-watchos-app4,3935,204,2021-07-18,HKQuantityTypeBloodPressureSystolic; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingPower,Swift,True,True
+REPO3019,workout-sync,4458,396,2022-01-14,HKQuantityTypeAppleStandTime; HKQuantityTypeDistanceWalkingRunning; HKQuantityTypeHeight; HKWorkoutTypeHIIT; HKQuantityTypeCyclingFTP,React Native,True,False
+REPO3020,health-charts,793,87,2024-09-30,HKQuantityTypeHeartRate; HKQuantityTypeBodyFatPercentage; HKQuantityTypeRespiratoryRate; HKQuantityTypeBodyMassIndex; HKQuantityTypeCyclingCadence,React Native,True,False
+REPO3021,ios-health-api,1931,487,2022-09-05,HKQuantityTypeHeartRate; HKQuantityTypeAppleExerciseTime; HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeWalkingHeartRateAverage; HKQuantityTypeBloodGlucose,Swift,False,False
+REPO3022,ios-health-dashboard,1370,216,2025-07-14,HKQuantityTypeDistanceCycling; HKQuantityTypeDietaryWater; HKQuantityTypeWalkingHeartRateAverage; HKWorkoutTypeHIIT; HKWorkoutTypeRunning; HKQuantityTypeCyclingPower,Objective-C,True,True
+REPO3023,ios-health-sync,3180,569,2023-03-25,HKQuantityTypeBloodGlucose; HKQuantityTypeBodyMass; HKQuantityTypeAppleExerciseTime; HKCategoryTypeSleepAnalysis; HKQuantityTypeBasalEnergyBurned; HKQuantityTypeDistanceSwimming; HKQuantityTypeCyclingFTP,React Native,True,False
+REPO3024,hk-sync-companion,1226,151,2024-03-06,HKWorkoutTypeHIIT; HKQuantityTypeCyclingFTP,Swift,True,False
+REPO3025,myhealth-export,3876,38,2021-12-19,HKQuantityTypeAppleStandTime; HKQuantityTypeVO2Max; HKQuantityTypeDietaryWater,Kotlin,False,False
+REPO3026,ios-health-logger,3893,275,2023-02-02,HKQuantityTypeDistanceSwimming; HKWorkoutTypeRunning; HKWorkoutTypeCycling; HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeHeartRate; HKQuantityTypeCyclingFTP,Swift,True,True
+REPO3027,workout-sample,3630,792,2025-08-19,HKQuantityTypeAppleExerciseTime; HKQuantityTypeRestingHeartRate; HKQuantityTypeAppleStandTime; HKQuantityTypeCyclingPower; HKQuantityTypeCyclingFTP,React Native,True,True
+REPO3028,ios-health-sync5,4222,162,2021-05-15,HKQuantityTypeBodyMass; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeAppleExerciseTime; HKQuantityTypeBloodGlucose,Kotlin,False,False
+REPO3029,hk-sync-kit,1645,59,2022-05-26,HKWorkoutTypeYoga; HKQuantityTypeAppleStandTime; HKQuantityTypeCyclingCadence,Swift,True,True
+REPO3030,health-widget6,4005,608,2023-07-03,HKQuantityTypeAppleExerciseTime; HKQuantityTypeRespiratoryRate; HKQuantityTypeWalkingHeartRateAverage,Swift,False,False
+REPO3031,swift-health-manager,407,166,2025-10-15,HKQuantityTypeFlightsClimbed; HKQuantityTypeAppleExerciseTime; HKQuantityTypeDietaryWater; HKQuantityTypeCyclingCadence; HKQuantityTypeCyclingFTP,Objective-C,True,False
+REPO3032,fitness-widget,1084,662,2021-12-21,HKCategoryTypeSleepAnalysis; HKQuantityTypeBloodGlucose; HKQuantityTypeWalkingHeartRateAverage; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingFTP,Swift,True,True
+REPO3033,myhealth-sample,3254,598,2021-07-29,HKWorkoutTypeCycling; HKCategoryTypeSleepAnalysis; HKQuantityTypeBodyFatPercentage; HKQuantityTypeBloodGlucose; HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeBloodPressureSystolic,Swift,False,False
+REPO3034,hk-sync-manager6,2140,671,2024-12-27,HKWorkoutTypeRunning; HKQuantityTypeDistanceWalkingRunning; HKQuantityTypeRestingHeartRate; HKQuantityTypeCyclingSpeed,Kotlin,True,True
+REPO3035,hk-sync-api,1147,738,2021-02-22,HKWorkoutTypeHIIT,Python,False,False
+REPO3036,workout-demo,1822,702,2023-12-31,HKQuantityTypeBloodPressureDiastolic; HKWorkoutTypeSwimming; HKQuantityTypeHeartRate; HKQuantityTypeDistanceCycling; HKQuantityTypeCyclingCadence,Python,True,False
+REPO3037,health-analyzer,2119,742,2025-07-14,HKQuantityTypeAppleStandTime; HKQuantityTypeFlightsClimbed; HKQuantityTypeAppleExerciseTime,Swift,False,False
+REPO3038,health-sync,2135,599,2022-08-26,HKQuantityTypeBloodPressureSystolic; HKQuantityTypeBodyMassIndex,Python,False,False
+REPO3039,hk-watchos-app2,443,154,2021-10-09,HKQuantityTypeDistanceCycling; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeDistanceSwimming; HKQuantityTypeActiveEnergyBurned; HKQuantityTypeRestingHeartRate; HKQuantityTypeBodyMass,Objective-C,False,False
+REPO3040,health-bridge,1449,320,2024-07-23,HKQuantityTypeDietaryWater; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeRespiratoryRate; HKQuantityTypeBasalEnergyBurned; HKQuantityTypeOxygenSaturation; HKQuantityTypeCyclingPower; HKQuantityTypeCyclingCadence,Swift,True,True
+REPO3041,workout-widget,3553,648,2023-05-30,HKQuantityTypeDistanceCycling; HKWorkoutTypeYoga; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingFTP,Flutter,True,True
+REPO3042,swift-health-kit,4351,195,2021-02-06,HKQuantityTypeHeartRate,Swift,False,False
+REPO3043,fitness-api7,2383,466,2025-01-30,HKQuantityTypeBasalEnergyBurned; HKQuantityTypeDistanceWalkingRunning; HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeCyclingCadence; HKQuantityTypeCyclingFTP,React Native,True,True
+REPO3044,apple-health-reader9,1075,216,2025-02-12,HKWorkoutTypeYoga; HKQuantityTypeBodyMass; HKQuantityTypeFlightsClimbed,Swift,False,False
+REPO3045,myhealth-analyzer,4381,638,2021-04-10,HKQuantityTypeDistanceWalkingRunning; HKQuantityTypeBloodPressureSystolic,Swift,False,False
+REPO3046,hk-tracker,1255,210,2024-11-24,HKWorkoutTypeCycling; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingCadence,Swift,True,True
+REPO3047,hk-analyzer,2316,116,2025-05-27,HKQuantityTypeDistanceSwimming; HKWorkoutTypeCycling; HKQuantityTypeBasalEnergyBurned,Swift,False,False
+REPO3048,swift-health-widget,4491,508,2022-03-02,HKQuantityTypeBodyMass; HKWorkoutTypeYoga; HKQuantityTypeBodyFatPercentage; HKQuantityTypeAppleExerciseTime; HKQuantityTypeWalkingHeartRateAverage; HKQuantityTypeCyclingFTP,Python,True,True
+REPO3049,healthkit-tracker,830,262,2024-08-12,HKQuantityTypeActiveEnergyBurned; HKQuantityTypeDistanceWalkingRunning; HKQuantityTypeAppleExerciseTime; HKQuantityTypeDistanceCycling; HKWorkoutTypeRunning; HKQuantityTypeRestingHeartRate; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingPower,Objective-C,True,True
+REPO3050,workout-demo9,2562,436,2025-02-21,HKQuantityTypeDistanceWalkingRunning,Swift,False,False
+REPO3051,hk-dashboard,2198,750,2021-07-10,HKQuantityTypeAppleStandTime; HKQuantityTypeCyclingSpeed,React Native,True,False
+REPO3052,apple-health-export,1367,115,2021-09-29,HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeRespiratoryRate; HKQuantityTypeBodyFatPercentage; HKQuantityTypeAppleExerciseTime,Swift,False,False
+REPO3053,apple-health-export8,1071,494,2023-09-27,HKQuantityTypeRestingHeartRate; HKWorkoutTypeHIIT; HKQuantityTypeDistanceCycling; HKWorkoutTypeRunning; HKQuantityTypeRespiratoryRate; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingFTP,Swift,True,False
+REPO3054,swift-health-dashboard,1835,685,2025-11-24,HKQuantityTypeBodyFatPercentage; HKQuantityTypeCyclingPower,React Native,True,True
+REPO3055,myhealth-export8,448,11,2024-08-10,HKWorkoutTypeSwimming; HKQuantityTypeBodyMassIndex; HKQuantityTypeRestingHeartRate; HKQuantityTypeBloodPressureSystolic; HKWorkoutTypeRunning; HKWorkoutTypeHIIT; HKQuantityTypeCyclingPower,Swift,True,True
+REPO3056,swift-health-watchos-app,1825,563,2024-08-10,HKQuantityTypeActiveEnergyBurned; HKWorkoutTypeYoga; HKQuantityTypeCyclingFTP,Flutter,True,True
+REPO3057,fitness-sync,146,105,2023-04-07,HKQuantityTypeRespiratoryRate; HKWorkoutTypeHIIT; HKQuantityTypeDistanceCycling; HKQuantityTypeActiveEnergyBurned; HKQuantityTypeCyclingCadence,Flutter,True,True
+REPO3058,hk-sync-tracker,1695,670,2024-10-07,HKWorkoutTypeHIIT,Python,False,False
+REPO3059,health-manager,3876,733,2024-09-07,HKQuantityTypeAppleExerciseTime,React Native,False,False
+REPO3060,swift-health-export,2392,560,2023-12-06,HKWorkoutTypeYoga; HKQuantityTypeCyclingPower,React Native,True,False
+REPO3061,healthkit-charts,3219,220,2023-07-26,HKQuantityTypeBasalEnergyBurned; HKQuantityTypeAppleExerciseTime; HKWorkoutTypeCycling; HKWorkoutTypeSwimming; HKQuantityTypeCyclingPower; HKQuantityTypeCyclingFTP,Objective-C,True,False
+REPO3062,hk-bridge,3747,674,2024-04-21,HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeCyclingCadence,Swift,True,False
+REPO3063,healthkit-analyzer,1423,748,2025-07-28,HKQuantityTypeHeartRate; HKQuantityTypeVO2Max; HKQuantityTypeBloodGlucose; HKQuantityTypeAppleExerciseTime; HKQuantityTypeDistanceCycling; HKQuantityTypeRestingHeartRate,Swift,False,False
+REPO3064,hk-kit,2809,301,2023-07-17,HKQuantityTypeDistanceSwimming; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeOxygenSaturation; HKQuantityTypeWalkingHeartRateAverage; HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeBloodGlucose,Swift,False,False
+REPO3065,apple-health-bridge,1781,205,2022-03-06,HKWorkoutTypeCycling; HKQuantityTypeDietaryWater; HKWorkoutTypeSwimming; HKQuantityTypeWalkingHeartRateAverage; HKQuantityTypeHeight,Kotlin,False,False
+REPO3066,health-logger,3420,690,2025-03-12,HKCategoryTypeSleepAnalysis; HKQuantityTypeFlightsClimbed; HKQuantityTypeWalkingHeartRateAverage; HKQuantityTypeVO2Max; HKWorkoutTypeCycling; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeCyclingPower,Kotlin,True,False
+REPO3067,ios-health-tracker,2348,699,2022-05-29,HKQuantityTypeDistanceWalkingRunning; HKQuantityTypeStepCount; HKQuantityTypeBloodPressureDiastolic; HKQuantityTypeBasalEnergyBurned; HKQuantityTypeHeartRate; HKQuantityTypeCyclingPower; HKQuantityTypeCyclingFTP,Swift,True,False
+REPO3068,workout-widget2,3186,243,2023-11-13,HKQuantityTypeAppleExerciseTime; HKQuantityTypeRespiratoryRate; HKQuantityTypeDistanceWalkingRunning,Kotlin,False,False
+REPO3069,healthkit-kit,3630,230,2024-07-21,HKQuantityTypeBloodGlucose; HKWorkoutTypeHIIT; HKWorkoutTypeRunning; HKQuantityTypeOxygenSaturation; HKQuantityTypeCyclingPower,React Native,True,False
+REPO3070,hk-sync-widget,3511,285,2024-02-14,HKQuantityTypeBodyMass; HKQuantityTypeHeight; HKQuantityTypeRespiratoryRate; HKQuantityTypeFlightsClimbed; HKWorkoutTypeRunning; HKQuantityTypeActiveEnergyBurned; HKQuantityTypeCyclingSpeed; HKQuantityTypeCyclingPower,Kotlin,True,True
+REPO3071,myhealth-demo,417,792,2024-07-04,HKQuantityTypeOxygenSaturation; HKQuantityTypeCyclingCadence,Kotlin,True,True
+REPO3072,myhealth-manager,4139,163,2023-05-02,HKWorkoutTypeHIIT,Flutter,False,False
+REPO3073,hk-manager,4346,486,2024-02-24,HKQuantityTypeDietaryWater; HKQuantityTypeBodyMass,Swift,False,False
+REPO3074,hk-manager9,2630,390,2025-06-19,HKQuantityTypeDietaryWater; HKCategoryTypeSleepAnalysis,Swift,False,False
+REPO3075,ios-health-demo,360,303,2024-08-27,HKWorkoutTypeSwimming; HKQuantityTypeHeight; HKQuantityTypeStepCount; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeWalkingHeartRateAverage,Objective-C,False,False
+REPO3076,health-analyzer3,1727,686,2024-07-13,HKQuantityTypeFlightsClimbed,Objective-C,False,False
+REPO3077,ios-health-export5,195,470,2025-01-08,HKQuantityTypeAppleExerciseTime; HKWorkoutTypeCycling; HKQuantityTypeDietaryWater; HKWorkoutTypeSwimming; HKWorkoutTypeYoga; HKQuantityTypeCyclingCadence,React Native,True,True
+REPO3078,hk-dashboard4,3314,443,2022-10-10,HKQuantityTypeVO2Max; HKQuantityTypeActiveEnergyBurned; HKQuantityTypeDistanceCycling,Swift,False,False
+REPO3079,ios-health-export2,2375,702,2022-09-10,HKWorkoutTypeSwimming; HKQuantityTypeDistanceSwimming; HKQuantityTypeActiveEnergyBurned; HKWorkoutTypeYoga; HKQuantityTypeDietaryEnergyConsumed; HKQuantityTypeDistanceCycling; HKQuantityTypeCyclingSpeed,Swift,True,True
